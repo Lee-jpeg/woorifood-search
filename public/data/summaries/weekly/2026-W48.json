@@ -2,150 +2,153 @@
   "week_id": "2026-W48",
   "start_date": "2026-11-23",
   "end_date": "2026-11-29",
-  "total_articles": 514,
+  "total_articles": 552,
   "days_included": [
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
   ],
   "top_keywords": [
     {
-      "keyword": "간편식",
+      "keyword": "K-라이스페스타",
       "count": 3
-    },
-    {
-      "keyword": "신제품",
-      "count": 3
-    },
-    {
-      "keyword": "식물성 단백질",
-      "count": 2
-    },
-    {
-      "keyword": "알룰로스",
-      "count": 2
-    },
-    {
-      "keyword": "저칼로리",
-      "count": 2
-    },
-    {
-      "keyword": "필코노미",
-      "count": 1
     },
     {
       "keyword": "소비 트렌드",
+      "count": 3
+    },
+    {
+      "keyword": "저당",
+      "count": 3
+    },
+    {
+      "keyword": "철원 오대쌀",
+      "count": 2
+    },
+    {
+      "keyword": "냉동즉석밥",
+      "count": 2
+    },
+    {
+      "keyword": "AI",
+      "count": 2
+    },
+    {
+      "keyword": "외국인 고객",
+      "count": 2
+    },
+    {
+      "keyword": "수출",
+      "count": 2
+    },
+    {
+      "keyword": "편의점",
+      "count": 2
+    },
+    {
+      "keyword": "소스",
+      "count": 2
+    },
+    {
+      "keyword": "간편식",
+      "count": 2
+    },
+    {
+      "keyword": "간편식 트렌드",
       "count": 1
     },
     {
-      "keyword": "연말 쇼핑",
+      "keyword": "국산 쌀 부가가치",
       "count": 1
     },
     {
-      "keyword": "식품업계",
+      "keyword": "G마켓",
       "count": 1
     },
     {
-      "keyword": "겨울 상품",
+      "keyword": "중소 셀러",
       "count": 1
     },
     {
-      "keyword": "감성 소비",
+      "keyword": "매출 증대",
       "count": 1
     },
     {
-      "keyword": "혈당 관리",
+      "keyword": "젠지 과외쌤",
       "count": 1
     },
     {
-      "keyword": "낫토",
+      "keyword": "식품 유통",
       "count": 1
     },
     {
-      "keyword": "발효식품",
+      "keyword": "이커머스",
       "count": 1
     },
     {
-      "keyword": "식이섬유",
+      "keyword": "인공지능",
       "count": 1
     },
     {
-      "keyword": "건강 식단",
+      "keyword": "약국",
       "count": 1
     },
     {
-      "keyword": "온몸 관리",
+      "keyword": "다국어 정보",
       "count": 1
     },
     {
-      "keyword": "웰니스",
+      "keyword": "건강기능식품",
       "count": 1
     },
     {
-      "keyword": "이너 뷰티",
+      "keyword": "시장 동향 분석",
       "count": 1
     },
     {
-      "keyword": "식물성 대체 단백질",
-      "count": 1
-    },
-    {
-      "keyword": "소비자 선호도",
-      "count": 1
-    },
-    {
-      "keyword": "맛",
-      "count": 1
-    },
-    {
-      "keyword": "친숙함",
-      "count": 1
-    },
-    {
-      "keyword": "디카페인",
-      "count": 1
-    },
-    {
-      "keyword": "제로음료",
+      "keyword": "자연어 처리",
       "count": 1
     }
   ],
   "daily_keyword_freq": {
-    "간편식": 3,
-    "신제품": 3,
-    "식물성 단백질": 2,
-    "알룰로스": 2,
-    "저칼로리": 2,
-    "필코노미": 1,
-    "소비 트렌드": 1,
-    "연말 쇼핑": 1,
-    "식품업계": 1,
-    "겨울 상품": 1,
-    "감성 소비": 1,
-    "혈당 관리": 1,
-    "낫토": 1,
-    "발효식품": 1,
-    "식이섬유": 1,
-    "건강 식단": 1,
-    "온몸 관리": 1,
-    "웰니스": 1,
-    "이너 뷰티": 1,
-    "식물성 대체 단백질": 1,
-    "소비자 선호도": 1,
-    "맛": 1,
-    "친숙함": 1,
-    "디카페인": 1,
-    "제로음료": 1
+    "K-라이스페스타": 3,
+    "소비 트렌드": 3,
+    "저당": 3,
+    "철원 오대쌀": 2,
+    "냉동즉석밥": 2,
+    "AI": 2,
+    "외국인 고객": 2,
+    "수출": 2,
+    "편의점": 2,
+    "소스": 2,
+    "간편식": 2,
+    "간편식 트렌드": 1,
+    "국산 쌀 부가가치": 1,
+    "G마켓": 1,
+    "중소 셀러": 1,
+    "매출 증대": 1,
+    "젠지 과외쌤": 1,
+    "식품 유통": 1,
+    "이커머스": 1,
+    "인공지능": 1,
+    "약국": 1,
+    "다국어 정보": 1,
+    "건강기능식품": 1,
+    "시장 동향 분석": 1,
+    "자연어 처리": 1
   },
   "category_totals": {
-    "consumer": 7,
-    "product": 7,
-    "ingredient": 4,
-    "manufacturing": 1,
-    "other": 41
+    "product": 10,
+    "market": 4,
+    "other": 15,
+    "ingredient": 2,
+    "manufacturing": 4,
+    "consumer": 2,
+    "regulation": 1
   },
   "highlighted_articles": [
     {
@@ -695,7 +698,8 @@
     "2026-11-25": 94,
     "2026-11-26": 94,
     "2026-11-27": 87,
-    "2026-11-28": 60
+    "2026-11-28": 60,
+    "2026-11-29": 38
   },
   "ai_summary": null
 }
