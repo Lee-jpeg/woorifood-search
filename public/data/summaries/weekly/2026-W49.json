@@ -2,147 +2,147 @@
   "week_id": "2026-W49",
   "start_date": "2026-11-30",
   "end_date": "2026-12-06",
-  "total_articles": 152,
+  "total_articles": 238,
   "days_included": [
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-03"
   ],
   "top_keywords": [
     {
-      "keyword": "병아리콩",
-      "count": 4
-    },
-    {
-      "keyword": "식이섬유",
-      "count": 4
-    },
-    {
-      "keyword": "단백질",
-      "count": 4
+      "keyword": "양념",
+      "count": 2
     },
     {
       "keyword": "소스",
-      "count": 4
+      "count": 2
     },
     {
       "keyword": "식물성 단백질",
-      "count": 3
-    },
-    {
-      "keyword": "웰니스 트렌드",
-      "count": 3
-    },
-    {
-      "keyword": "식물성",
-      "count": 3
-    },
-    {
-      "keyword": "신제품",
-      "count": 3
-    },
-    {
-      "keyword": "웰니스",
-      "count": 3
-    },
-    {
-      "keyword": "현지화",
       "count": 2
     },
     {
-      "keyword": "글로컬 커머스",
+      "keyword": "저당",
       "count": 2
     },
     {
-      "keyword": "장류",
-      "count": 2
+      "keyword": "제철코어",
+      "count": 1
     },
     {
-      "keyword": "천연조미료",
-      "count": 2
+      "keyword": "도루묵",
+      "count": 1
     },
     {
-      "keyword": "쌈장 만들기",
-      "count": 2
+      "keyword": "미식 트렌드",
+      "count": 1
     },
     {
-      "keyword": "마을기업",
-      "count": 2
+      "keyword": "제철 식재료",
+      "count": 1
     },
     {
-      "keyword": "삼양식품",
-      "count": 2
+      "keyword": "농업 경쟁력",
+      "count": 1
     },
     {
-      "keyword": "칙키피",
-      "count": 2
+      "keyword": "식품산업 선순환",
+      "count": 1
     },
     {
-      "keyword": "펄스랩",
-      "count": 2
+      "keyword": "음식문화",
+      "count": 1
+    },
+    {
+      "keyword": "브랜드 가치",
+      "count": 1
     },
     {
       "keyword": "소비 트렌드",
-      "count": 2
-    },
-    {
-      "keyword": "매출 성장",
-      "count": 2
-    },
-    {
-      "keyword": "단백질 식품 시장",
       "count": 1
     },
     {
-      "keyword": "고단백",
+      "keyword": "김치 가공사업",
       "count": 1
     },
     {
-      "keyword": "뷰웍스",
+      "keyword": "간편식",
       "count": 1
     },
     {
-      "keyword": "정지영상 디텍터",
+      "keyword": "가공제품",
       "count": 1
     },
     {
-      "keyword": "FDA 허가",
+      "keyword": "자연 조미료",
+      "count": 1
+    },
+    {
+      "keyword": "김장철 한시 판매",
+      "count": 1
+    },
+    {
+      "keyword": "지역 특산물",
+      "count": 1
+    },
+    {
+      "keyword": "두부참치조합",
+      "count": 1
+    },
+    {
+      "keyword": "저염양념",
+      "count": 1
+    },
+    {
+      "keyword": "단백질식단",
+      "count": 1
+    },
+    {
+      "keyword": "복합탄수화물",
+      "count": 1
+    },
+    {
+      "keyword": "풍미증진",
+      "count": 1
+    },
+    {
+      "keyword": "삼양식품",
       "count": 1
     }
   ],
   "daily_keyword_freq": {
-    "병아리콩": 4,
-    "식이섬유": 4,
-    "단백질": 4,
-    "소스": 4,
-    "식물성 단백질": 3,
-    "웰니스 트렌드": 3,
-    "식물성": 3,
-    "신제품": 3,
-    "웰니스": 3,
-    "현지화": 2,
-    "글로컬 커머스": 2,
-    "장류": 2,
-    "천연조미료": 2,
-    "쌈장 만들기": 2,
-    "마을기업": 2,
-    "삼양식품": 2,
-    "칙키피": 2,
-    "펄스랩": 2,
-    "소비 트렌드": 2,
-    "매출 성장": 2,
-    "단백질 식품 시장": 1,
-    "고단백": 1,
-    "뷰웍스": 1,
-    "정지영상 디텍터": 1,
-    "FDA 허가": 1
+    "양념": 2,
+    "소스": 2,
+    "식물성 단백질": 2,
+    "저당": 2,
+    "제철코어": 1,
+    "도루묵": 1,
+    "미식 트렌드": 1,
+    "제철 식재료": 1,
+    "농업 경쟁력": 1,
+    "식품산업 선순환": 1,
+    "음식문화": 1,
+    "브랜드 가치": 1,
+    "소비 트렌드": 1,
+    "김치 가공사업": 1,
+    "간편식": 1,
+    "가공제품": 1,
+    "자연 조미료": 1,
+    "김장철 한시 판매": 1,
+    "지역 특산물": 1,
+    "두부참치조합": 1,
+    "저염양념": 1,
+    "단백질식단": 1,
+    "복합탄수화물": 1,
+    "풍미증진": 1,
+    "삼양식품": 1
   },
   "category_totals": {
-    "product": 12,
-    "other": 56,
-    "market": 7,
-    "consumer": 5,
-    "manufacturing": 1,
-    "ingredient": 3
+    "consumer": 7,
+    "market": 1,
+    "product": 6,
+    "ingredient": 3,
+    "other": 69
   },
   "highlighted_articles": [
     {
@@ -681,7 +681,8 @@
   ],
   "daily_article_counts": {
     "2026-11-30": 68,
-    "2026-12-01": 84
+    "2026-12-01": 84,
+    "2026-12-03": 86
   },
   "ai_summary": null
 }
