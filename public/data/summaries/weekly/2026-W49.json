@@ -2,19 +2,64 @@
   "week_id": "2026-W49",
   "start_date": "2026-11-30",
   "end_date": "2026-12-06",
-  "total_articles": 238,
+  "total_articles": 331,
   "days_included": [
     "2026-11-30",
     "2026-12-01",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
   ],
   "top_keywords": [
     {
-      "keyword": "양념",
-      "count": 2
+      "keyword": "동원F&B",
+      "count": 8
+    },
+    {
+      "keyword": "비비드키친",
+      "count": 8
+    },
+    {
+      "keyword": "저칼로리",
+      "count": 7
+    },
+    {
+      "keyword": "저당",
+      "count": 6
+    },
+    {
+      "keyword": "정문목",
+      "count": 4
+    },
+    {
+      "keyword": "배양육",
+      "count": 3
+    },
+    {
+      "keyword": "대량생산",
+      "count": 3
     },
     {
       "keyword": "소스",
+      "count": 3
+    },
+    {
+      "keyword": "K푸드",
+      "count": 2
+    },
+    {
+      "keyword": "단백질 공급원",
+      "count": 2
+    },
+    {
+      "keyword": "가공식품",
+      "count": 2
+    },
+    {
+      "keyword": "동원홈푸드",
+      "count": 2
+    },
+    {
+      "keyword": "저당·저칼로리",
       "count": 2
     },
     {
@@ -22,127 +67,85 @@
       "count": 2
     },
     {
-      "keyword": "저당",
+      "keyword": "유통 인프라",
       "count": 2
     },
     {
-      "keyword": "제철코어",
-      "count": 1
+      "keyword": "식물성 지지체",
+      "count": 2
     },
     {
-      "keyword": "도루묵",
-      "count": 1
+      "keyword": "롯데정밀화학",
+      "count": 2
     },
     {
-      "keyword": "미식 트렌드",
-      "count": 1
+      "keyword": "저당소스",
+      "count": 2
     },
     {
-      "keyword": "제철 식재료",
-      "count": 1
+      "keyword": "소스 수출",
+      "count": 2
     },
     {
-      "keyword": "농업 경쟁력",
-      "count": 1
+      "keyword": "소스 사업",
+      "count": 2
     },
     {
-      "keyword": "식품산업 선순환",
-      "count": 1
+      "keyword": "CU",
+      "count": 2
     },
     {
-      "keyword": "음식문화",
-      "count": 1
+      "keyword": "그릭요거트",
+      "count": 2
     },
     {
-      "keyword": "브랜드 가치",
-      "count": 1
+      "keyword": "유자청",
+      "count": 2
     },
     {
-      "keyword": "소비 트렌드",
-      "count": 1
+      "keyword": "알룰로스",
+      "count": 2
     },
     {
-      "keyword": "김치 가공사업",
-      "count": 1
-    },
-    {
-      "keyword": "간편식",
-      "count": 1
-    },
-    {
-      "keyword": "가공제품",
-      "count": 1
-    },
-    {
-      "keyword": "자연 조미료",
-      "count": 1
-    },
-    {
-      "keyword": "김장철 한시 판매",
-      "count": 1
-    },
-    {
-      "keyword": "지역 특산물",
-      "count": 1
-    },
-    {
-      "keyword": "두부참치조합",
-      "count": 1
-    },
-    {
-      "keyword": "저염양념",
-      "count": 1
-    },
-    {
-      "keyword": "단백질식단",
-      "count": 1
-    },
-    {
-      "keyword": "복합탄수화물",
-      "count": 1
-    },
-    {
-      "keyword": "풍미증진",
-      "count": 1
-    },
-    {
-      "keyword": "삼양식품",
+      "keyword": "소이 로스팅",
       "count": 1
     }
   ],
   "daily_keyword_freq": {
-    "양념": 2,
-    "소스": 2,
+    "동원F&B": 8,
+    "비비드키친": 8,
+    "저칼로리": 7,
+    "저당": 6,
+    "정문목": 4,
+    "배양육": 3,
+    "대량생산": 3,
+    "소스": 3,
+    "K푸드": 2,
+    "단백질 공급원": 2,
+    "가공식품": 2,
+    "동원홈푸드": 2,
+    "저당·저칼로리": 2,
     "식물성 단백질": 2,
-    "저당": 2,
-    "제철코어": 1,
-    "도루묵": 1,
-    "미식 트렌드": 1,
-    "제철 식재료": 1,
-    "농업 경쟁력": 1,
-    "식품산업 선순환": 1,
-    "음식문화": 1,
-    "브랜드 가치": 1,
-    "소비 트렌드": 1,
-    "김치 가공사업": 1,
-    "간편식": 1,
-    "가공제품": 1,
-    "자연 조미료": 1,
-    "김장철 한시 판매": 1,
-    "지역 특산물": 1,
-    "두부참치조합": 1,
-    "저염양념": 1,
-    "단백질식단": 1,
-    "복합탄수화물": 1,
-    "풍미증진": 1,
-    "삼양식품": 1
+    "유통 인프라": 2,
+    "식물성 지지체": 2,
+    "롯데정밀화학": 2,
+    "저당소스": 2,
+    "소스 수출": 2,
+    "소스 사업": 2,
+    "CU": 2,
+    "그릭요거트": 2,
+    "유자청": 2,
+    "알룰로스": 2,
+    "소이 로스팅": 1
   },
   "category_totals": {
-    "consumer": 7,
-    "market": 1,
-    "product": 6,
-    "ingredient": 3,
-    "other": 69
+    "product": 12,
+    "market": 16,
+    "manufacturing": 3,
+    "consumer": 11,
+    "other": 48,
+    "regulation": 2,
+    "ingredient": 1
   },
   "highlighted_articles": [
     {
@@ -682,7 +685,8 @@
   "daily_article_counts": {
     "2026-11-30": 68,
     "2026-12-01": 84,
-    "2026-12-03": 86
+    "2026-12-03": 86,
+    "2026-12-04": 93
   },
   "ai_summary": null
 }
