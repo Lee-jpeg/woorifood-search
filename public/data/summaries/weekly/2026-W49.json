@@ -2,7 +2,7 @@
   "week_id": "2026-W49",
   "start_date": "2026-11-30",
   "end_date": "2026-12-06",
-  "total_articles": 331,
+  "total_articles": 318,
   "days_included": [
     "2026-11-30",
     "2026-12-01",
@@ -11,95 +11,91 @@
   ],
   "top_keywords": [
     {
-      "keyword": "동원F&B",
-      "count": 8
-    },
-    {
-      "keyword": "비비드키친",
-      "count": 8
-    },
-    {
-      "keyword": "저칼로리",
-      "count": 7
-    },
-    {
-      "keyword": "저당",
-      "count": 6
-    },
-    {
-      "keyword": "정문목",
-      "count": 4
-    },
-    {
-      "keyword": "배양육",
-      "count": 3
-    },
-    {
-      "keyword": "대량생산",
-      "count": 3
-    },
-    {
-      "keyword": "소스",
-      "count": 3
-    },
-    {
-      "keyword": "K푸드",
-      "count": 2
-    },
-    {
-      "keyword": "단백질 공급원",
-      "count": 2
-    },
-    {
-      "keyword": "가공식품",
-      "count": 2
-    },
-    {
-      "keyword": "동원홈푸드",
-      "count": 2
-    },
-    {
-      "keyword": "저당·저칼로리",
-      "count": 2
+      "keyword": "저당 굴소스",
+      "count": 5
     },
     {
       "keyword": "식물성 단백질",
+      "count": 4
+    },
+    {
+      "keyword": "저당 식자재",
+      "count": 4
+    },
+    {
+      "keyword": "저당 양념장",
+      "count": 4
+    },
+    {
+      "keyword": "동원F&B",
+      "count": 4
+    },
+    {
+      "keyword": "CJ제일제당",
+      "count": 4
+    },
+    {
+      "keyword": "저당",
+      "count": 3
+    },
+    {
+      "keyword": "쏘이뿜",
+      "count": 3
+    },
+    {
+      "keyword": "소이 로스팅",
+      "count": 3
+    },
+    {
+      "keyword": "비비드키친",
+      "count": 3
+    },
+    {
+      "keyword": "조직개편",
+      "count": 3
+    },
+    {
+      "keyword": "MZ세대",
       "count": 2
     },
     {
-      "keyword": "유통 인프라",
+      "keyword": "BCAA",
       "count": 2
     },
     {
-      "keyword": "식물성 지지체",
+      "keyword": "항산화",
       "count": 2
     },
     {
-      "keyword": "롯데정밀화학",
+      "keyword": "K-푸드",
       "count": 2
     },
     {
-      "keyword": "저당소스",
+      "keyword": "수출 확대",
       "count": 2
     },
     {
-      "keyword": "소스 수출",
+      "keyword": "BBQ",
       "count": 2
     },
     {
-      "keyword": "소스 사업",
+      "keyword": "소이소스",
       "count": 2
     },
     {
-      "keyword": "CU",
+      "keyword": "향미유",
       "count": 2
     },
     {
-      "keyword": "그릭요거트",
+      "keyword": "외식업 B2B",
       "count": 2
     },
     {
-      "keyword": "유자청",
+      "keyword": "정문목",
+      "count": 2
+    },
+    {
+      "keyword": "B2B 식자재",
       "count": 2
     },
     {
@@ -107,45 +103,48 @@
       "count": 2
     },
     {
-      "keyword": "소이 로스팅",
+      "keyword": "신소재",
+      "count": 2
+    },
+    {
+      "keyword": "호텔 유통",
       "count": 1
     }
   ],
   "daily_keyword_freq": {
-    "동원F&B": 8,
-    "비비드키친": 8,
-    "저칼로리": 7,
-    "저당": 6,
-    "정문목": 4,
-    "배양육": 3,
-    "대량생산": 3,
-    "소스": 3,
-    "K푸드": 2,
-    "단백질 공급원": 2,
-    "가공식품": 2,
-    "동원홈푸드": 2,
-    "저당·저칼로리": 2,
-    "식물성 단백질": 2,
-    "유통 인프라": 2,
-    "식물성 지지체": 2,
-    "롯데정밀화학": 2,
-    "저당소스": 2,
-    "소스 수출": 2,
-    "소스 사업": 2,
-    "CU": 2,
-    "그릭요거트": 2,
-    "유자청": 2,
+    "저당 굴소스": 5,
+    "식물성 단백질": 4,
+    "저당 식자재": 4,
+    "저당 양념장": 4,
+    "동원F&B": 4,
+    "CJ제일제당": 4,
+    "저당": 3,
+    "쏘이뿜": 3,
+    "소이 로스팅": 3,
+    "비비드키친": 3,
+    "조직개편": 3,
+    "MZ세대": 2,
+    "BCAA": 2,
+    "항산화": 2,
+    "K-푸드": 2,
+    "수출 확대": 2,
+    "BBQ": 2,
+    "소이소스": 2,
+    "향미유": 2,
+    "외식업 B2B": 2,
+    "정문목": 2,
+    "B2B 식자재": 2,
     "알룰로스": 2,
-    "소이 로스팅": 1
+    "신소재": 2,
+    "호텔 유통": 1
   },
   "category_totals": {
-    "product": 12,
-    "market": 16,
+    "market": 17,
+    "consumer": 12,
+    "product": 11,
+    "other": 35,
     "manufacturing": 3,
-    "consumer": 11,
-    "other": 48,
-    "regulation": 2,
-    "ingredient": 1
+    "ingredient": 2
   },
   "highlighted_articles": [
     {
@@ -686,7 +685,7 @@
     "2026-11-30": 68,
     "2026-12-01": 84,
     "2026-12-03": 86,
-    "2026-12-04": 93
+    "2026-12-04": 80
   },
   "ai_summary": null
 }
