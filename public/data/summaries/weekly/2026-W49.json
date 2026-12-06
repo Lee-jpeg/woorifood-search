@@ -2,151 +2,152 @@
   "week_id": "2026-W49",
   "start_date": "2026-11-30",
   "end_date": "2026-12-06",
-  "total_articles": 393,
+  "total_articles": 438,
   "days_included": [
     "2026-11-30",
     "2026-12-01",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ],
   "top_keywords": [
     {
-      "keyword": "BBQ",
+      "keyword": "이마트24",
       "count": 4
+    },
+    {
+      "keyword": "전통 유물",
+      "count": 3
     },
     {
       "keyword": "식물성 단백질",
-      "count": 4
+      "count": 2
     },
     {
-      "keyword": "알룰로스",
-      "count": 4
+      "keyword": "체중 관리",
+      "count": 2
+    },
+    {
+      "keyword": "소비트렌드",
+      "count": 2
     },
     {
       "keyword": "저당",
-      "count": 4
-    },
-    {
-      "keyword": "간장치킨",
-      "count": 3
-    },
-    {
-      "keyword": "쏘이뿜",
-      "count": 3
-    },
-    {
-      "keyword": "BCAA",
-      "count": 3
-    },
-    {
-      "keyword": "고단백",
-      "count": 3
-    },
-    {
-      "keyword": "동원홈푸드",
-      "count": 3
-    },
-    {
-      "keyword": "비건",
-      "count": 3
-    },
-    {
-      "keyword": "소이 로스팅",
       "count": 2
     },
     {
-      "keyword": "소스·양념류",
+      "keyword": "소스",
       "count": 2
     },
     {
-      "keyword": "글로벌 트렌드",
+      "keyword": "유물Z",
       "count": 2
     },
     {
-      "keyword": "학교급식",
-      "count": 2
+      "keyword": "롯데마트",
+      "count": 1
     },
     {
-      "keyword": "K푸드",
-      "count": 2
+      "keyword": "양념돼지왕갈비",
+      "count": 1
     },
     {
-      "keyword": "식품업계",
-      "count": 2
+      "keyword": "할인행사",
+      "count": 1
     },
     {
-      "keyword": "대체식품",
-      "count": 2
+      "keyword": "간편식",
+      "count": 1
     },
     {
-      "keyword": "식단관리",
-      "count": 2
+      "keyword": "오디맛간장",
+      "count": 1
     },
     {
-      "keyword": "삼양식품",
-      "count": 2
+      "keyword": "천연 식재료",
+      "count": 1
     },
     {
-      "keyword": "단백질",
-      "count": 2
+      "keyword": "특산물 활용 소스",
+      "count": 1
     },
     {
-      "keyword": "디핑소스",
-      "count": 2
+      "keyword": "프리미엄 조미료",
+      "count": 1
     },
     {
-      "keyword": "저당 소스",
-      "count": 2
+      "keyword": "지역 상생 R&D",
+      "count": 1
     },
     {
-      "keyword": "비비드키친",
-      "count": 2
+      "keyword": "포만감",
+      "count": 1
     },
     {
-      "keyword": "소이소스",
-      "count": 2
+      "keyword": "아침 식단",
+      "count": 1
     },
     {
-      "keyword": "향미유",
-      "count": 2
+      "keyword": "퀵커머스",
+      "count": 1
+    },
+    {
+      "keyword": "식재료",
+      "count": 1
+    },
+    {
+      "keyword": "장보기",
+      "count": 1
+    },
+    {
+      "keyword": "유통채널",
+      "count": 1
+    },
+    {
+      "keyword": "논데어리",
+      "count": 1
+    },
+    {
+      "keyword": "카제인산염",
+      "count": 1
     }
   ],
   "daily_keyword_freq": {
-    "BBQ": 4,
-    "식물성 단백질": 4,
-    "알룰로스": 4,
-    "저당": 4,
-    "간장치킨": 3,
-    "쏘이뿜": 3,
-    "BCAA": 3,
-    "고단백": 3,
-    "동원홈푸드": 3,
-    "비건": 3,
-    "소이 로스팅": 2,
-    "소스·양념류": 2,
-    "글로벌 트렌드": 2,
-    "학교급식": 2,
-    "K푸드": 2,
-    "식품업계": 2,
-    "대체식품": 2,
-    "식단관리": 2,
-    "삼양식품": 2,
-    "단백질": 2,
-    "디핑소스": 2,
-    "저당 소스": 2,
-    "비비드키친": 2,
-    "소이소스": 2,
-    "향미유": 2
+    "이마트24": 4,
+    "전통 유물": 3,
+    "식물성 단백질": 2,
+    "체중 관리": 2,
+    "소비트렌드": 2,
+    "저당": 2,
+    "소스": 2,
+    "유물Z": 2,
+    "롯데마트": 1,
+    "양념돼지왕갈비": 1,
+    "할인행사": 1,
+    "간편식": 1,
+    "오디맛간장": 1,
+    "천연 식재료": 1,
+    "특산물 활용 소스": 1,
+    "프리미엄 조미료": 1,
+    "지역 상생 R&D": 1,
+    "포만감": 1,
+    "아침 식단": 1,
+    "퀵커머스": 1,
+    "식재료": 1,
+    "장보기": 1,
+    "유통채널": 1,
+    "논데어리": 1,
+    "카제인산염": 1
   },
   "category_totals": {
-    "product": 16,
-    "other": 29,
-    "market": 13,
-    "consumer": 11,
-    "regulation": 3,
-    "ingredient": 2,
-    "manufacturing": 1
+    "market": 3,
+    "product": 8,
+    "consumer": 6,
+    "regulation": 2,
+    "manufacturing": 1,
+    "other": 24,
+    "ingredient": 1
   },
   "highlighted_articles": [
     {
@@ -688,7 +689,8 @@
     "2026-12-01": 84,
     "2026-12-03": 86,
     "2026-12-04": 80,
-    "2026-12-05": 75
+    "2026-12-05": 75,
+    "2026-12-06": 45
   },
   "ai_summary": null
 }
