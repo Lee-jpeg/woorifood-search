@@ -2,104 +2,41 @@
   "week_id": "2026-W50",
   "start_date": "2026-12-07",
   "end_date": "2026-12-13",
-  "total_articles": 335,
+  "total_articles": 410,
   "days_included": [
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
   "top_keywords": [
     {
-      "keyword": "K-푸드",
-      "count": 4
-    },
-    {
-      "keyword": "식물성 단백질",
+      "keyword": "RMR",
       "count": 3
     },
     {
-      "keyword": "솔티드 카라멜 소스",
+      "keyword": "K-푸드",
       "count": 2
     },
     {
-      "keyword": "바코드",
+      "keyword": "풀무원",
       "count": 2
-    },
-    {
-      "keyword": "유통물류",
-      "count": 2
-    },
-    {
-      "keyword": "상품데이터",
-      "count": 2
-    },
-    {
-      "keyword": "AI 트렌드 분석",
-      "count": 2
-    },
-    {
-      "keyword": "함양 농식품",
-      "count": 2
-    },
-    {
-      "keyword": "캐나다 수출",
-      "count": 2
-    },
-    {
-      "keyword": "파리바게뜨",
-      "count": 1
-    },
-    {
-      "keyword": "초콜릿 케이크",
-      "count": 1
-    },
-    {
-      "keyword": "쿠키",
-      "count": 1
-    },
-    {
-      "keyword": "포켓몬",
-      "count": 1
-    },
-    {
-      "keyword": "사조대림",
-      "count": 1
-    },
-    {
-      "keyword": "츠쿠네",
-      "count": 1
     },
     {
       "keyword": "간편식",
+      "count": 2
+    },
+    {
+      "keyword": "단백질",
+      "count": 2
+    },
+    {
+      "keyword": "지역 농산물",
       "count": 1
     },
     {
-      "keyword": "단짠타레",
-      "count": 1
-    },
-    {
-      "keyword": "매콤소금",
-      "count": 1
-    },
-    {
-      "keyword": "일본식 소스",
-      "count": 1
-    },
-    {
-      "keyword": "교촌치킨",
-      "count": 1
-    },
-    {
-      "keyword": "이금기",
-      "count": 1
-    },
-    {
-      "keyword": "북경오리맛",
-      "count": 1
-    },
-    {
-      "keyword": "현지화 메뉴",
+      "keyword": "업사이클링",
       "count": 1
     },
     {
@@ -107,45 +44,109 @@
       "count": 1
     },
     {
-      "keyword": "북미 판로 확대",
+      "keyword": "저당",
+      "count": 1
+    },
+    {
+      "keyword": "곶감치즈잼",
+      "count": 1
+    },
+    {
+      "keyword": "식물성 버터",
+      "count": 1
+    },
+    {
+      "keyword": "캐슈",
+      "count": 1
+    },
+    {
+      "keyword": "발효 미생물",
+      "count": 1
+    },
+    {
+      "keyword": "배양물",
+      "count": 1
+    },
+    {
+      "keyword": "비건 유제품",
+      "count": 1
+    },
+    {
+      "keyword": "충주씨",
+      "count": 1
+    },
+    {
+      "keyword": "지역 농특산물",
+      "count": 1
+    },
+    {
+      "keyword": "브랜드 마케팅",
+      "count": 1
+    },
+    {
+      "keyword": "고품질 농산물",
+      "count": 1
+    },
+    {
+      "keyword": "콩 단백질",
+      "count": 1
+    },
+    {
+      "keyword": "풋내",
+      "count": 1
+    },
+    {
+      "keyword": "리폭시게나아제",
+      "count": 1
+    },
+    {
+      "keyword": "LOX",
+      "count": 1
+    },
+    {
+      "keyword": "식물성 육류",
+      "count": 1
+    },
+    {
+      "keyword": "K-트렌드",
       "count": 1
     }
   ],
   "daily_keyword_freq": {
-    "K-푸드": 4,
-    "식물성 단백질": 3,
-    "솔티드 카라멜 소스": 2,
-    "바코드": 2,
-    "유통물류": 2,
-    "상품데이터": 2,
-    "AI 트렌드 분석": 2,
-    "함양 농식품": 2,
-    "캐나다 수출": 2,
-    "파리바게뜨": 1,
-    "초콜릿 케이크": 1,
-    "쿠키": 1,
-    "포켓몬": 1,
-    "사조대림": 1,
-    "츠쿠네": 1,
-    "간편식": 1,
-    "단짠타레": 1,
-    "매콤소금": 1,
-    "일본식 소스": 1,
-    "교촌치킨": 1,
-    "이금기": 1,
-    "북경오리맛": 1,
-    "현지화 메뉴": 1,
+    "RMR": 3,
+    "K-푸드": 2,
+    "풀무원": 2,
+    "간편식": 2,
+    "단백질": 2,
+    "지역 농산물": 1,
+    "업사이클링": 1,
     "소스 개발": 1,
-    "북미 판로 확대": 1
+    "저당": 1,
+    "곶감치즈잼": 1,
+    "식물성 버터": 1,
+    "캐슈": 1,
+    "발효 미생물": 1,
+    "배양물": 1,
+    "비건 유제품": 1,
+    "충주씨": 1,
+    "지역 농특산물": 1,
+    "브랜드 마케팅": 1,
+    "고품질 농산물": 1,
+    "콩 단백질": 1,
+    "풋내": 1,
+    "리폭시게나아제": 1,
+    "LOX": 1,
+    "식물성 육류": 1,
+    "K-트렌드": 1
   },
   "category_totals": {
-    "product": 5,
-    "market": 6,
-    "regulation": 1,
-    "other": 68,
-    "ingredient": 1,
-    "consumer": 2,
-    "manufacturing": 6
+    "product": 8,
+    "ingredient": 2,
+    "market": 2,
+    "manufacturing": 3,
+    "other": 58,
+    "consumer": 1,
+    "regulation": 1
   },
   "highlighted_articles": [
     {
@@ -337,6 +338,56 @@
         "오이"
       ],
       "actionable_insight": "글로벌 유력 소스 브랜드와의 협업을 통한 현지화 소스 개발 및 식문화 결합형 메뉴 콘셉트 벤치마킹이 필요합니다."
+    },
+    {
+      "id": "5606d53996f7",
+      "title": "콩 단백질 풋내 줄일 때 먼저 볼 효소는 리폭시게나아제",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=420334",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-11T21:04:00+09:00",
+      "content": "2023년 학술지 Foods에 실린 ‘식물성 육류 대체품 가공에서 콩 단백질 원료의 풋내 조절’ 리뷰는 LOX 활성을 낮추고 산화를 억제하는 접근을 주요 관리 방향으로 정리했다. 따라서 원료 전처리와 분쇄·추출 단계에서는... ",
+      "search_keyword": "식물성 단백질",
+      "category": "manufacturing",
+      "keywords": [
+        "콩 단백질",
+        "풋내",
+        "리폭시게나아제",
+        "LOX",
+        "식물성 육류"
+      ],
+      "summary": "식물성 육류 및 소스류 제조 시 대두 원료에서 발생하는 풋내를 제어하기 위해 리폭시게나아제(LOX) 활성 억제와 산화 방지 공정이 핵심 관리 방향으로 제시되었습니다. 원료 전처리와 분쇄·추출 단계에서의 효소 제어가 최종 제품의 이냄 개선에 직접적인 영향을 미칩니다.",
+      "relevance_score": 9,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "콩 단백질",
+        "리폭시게나아제(LOX)"
+      ],
+      "actionable_insight": "대두 기반 소스 및 양념류 개발 시 전처리 및 추출 공정에서 리폭시게나아제(LOX) 활성을 억제하여 풋내를 원천 차단하는 공정 최적화가 필요합니다."
+    },
+    {
+      "id": "57ae515a46a6",
+      "title": "집에서 즐기는 전문점 맛…프리미엄 RMR 시장 확대",
+      "url": "http://www.4th.kr/news/articleView.html?idxno=2124028",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-11T18:46:00+09:00",
+      "content": "가정간편식(HMR)·RMR 시장을 선도하는 브랜드로 육성할 계획이다. 브랜드 정식 출시에 앞서 지난 9월 선보인 '본격 떡볶이'는 특허 기술인 이중 압출 공법으로 떡의 찰기와 식감을 살렸다. 양념은 유명 떡볶이 전문점의... ",
+      "search_keyword": "간편식 양념",
+      "category": "product",
+      "keywords": [
+        "RMR",
+        "이중 압출 공법",
+        "프리미엄 떡볶이 소스"
+      ],
+      "summary": "외식 전문점의 맛을 구현한 프리미엄 RMR 시장이 확대되는 추세입니다. 특허 받은 제조 공법으로 식감을 살린 떡과 유명 전문점 스타일의 양념을 결합한 가정간편식 제품 개발이 주목받고 있습니다.",
+      "relevance_score": 9,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "떡볶이 양념",
+        "쌀/밀 떡"
+      ],
+      "actionable_insight": "전문점 수준의 풍미를 재현하는 소스 배합 기술과 식감을 극대화하는 제조 공정의 결합이 RMR 제품 경쟁력의 핵심입니다."
     },
     {
       "id": "f0016713d0d7",
@@ -621,65 +672,14 @@
         "유지류"
       ],
       "actionable_insight": "글로벌 시장 공략을 위해 현지 소비자 입맛을 반영한 K-소스 및 양념류의 현지화 레시피 개발과 수출 전용 제품 라인업 확충이 필요합니다."
-    },
-    {
-      "id": "68717c600b98",
-      "title": "해동 없이 3분만에 완성되는 냉동찌개 비결?... 대상 청정원의 70년 식품...",
-      "url": "https://www.insight.co.kr/news/585105",
-      "source": "Naver News",
-      "language": "ko",
-      "published_at": "2026-12-08T15:52:00+09:00",
-      "content": "재료를 따로 손질하거나 해동하지 않고 냉동실에서 꺼내 물을 넣고 조리하면 된다.대상 청정원이 간편식... 적은 양을 만들더라도 재료 손질과 양념 준비 과정은 크게 달라지지 않기 때문이다. 대상은 이러한 식생활... ",
-      "search_keyword": "간편식 양념",
-      "category": "product",
-      "keywords": [
-        "냉동찌개",
-        "간편식",
-        "해동 생략",
-        "대상 청정원",
-        "조리 편의성"
-      ],
-      "summary": "대상 청정원이 해동 과정 없이 냉동 상태에서 바로 물과 함께 조리할 수 있는 간편식 냉동찌개를 선보였다. 1인 가구 및 소규모 가구를 대상으로 재료 손질과 양념 준비의 번거로움을 최소화한 조리 편의성 중심의 제품 콘셉트가 돋보인다.",
-      "relevance_score": 8,
-      "trend_signal": "rising",
-      "key_ingredients": [
-        "양념",
-        "찌개베이스"
-      ],
-      "actionable_insight": "해동 과정 없이 조리할 때도 풍미와 식감이 유지되는 급속냉동 및 양념 최적화 기술에 대한 R&D 접근이 필요합니다."
-    },
-    {
-      "id": "4dffe77983e5",
-      "title": "4년 전 인기 버거의 귀환…노브랜드 버거, 매콤한 맥앤치즈 출시 外 동...",
-      "url": "https://www.kukinews.com/article/view/kuk202612080114?mtm_campaign=naver",
-      "source": "Naver News",
-      "language": "ko",
-      "published_at": "2026-12-08T15:42:00+09:00",
-      "content": "이번 신메뉴는 지난 2022년 인기를 끌었던 맥앤치즈 버거에 매콤한 맛을 선호하는 최근 소비 트렌드를 반영한... 하림은 신선식품 직송 플랫폼 ‘오드그로서’를 통해 오준탁 셰프와 협업한 ‘하림 당일 도계 마라양념... ",
-      "search_keyword": "양념 트렌드",
-      "category": "product",
-      "keywords": [
-        "맥앤치즈",
-        "매콤한 맛",
-        "마라양념",
-        "셰프 협업"
-      ],
-      "summary": "노브랜드 버거는 과거 인기 메뉴였던 맥앤치즈에 최근의 매콤한 소비 트렌드를 반영한 신메뉴를 출시했습니다. 또한 하림은 셰프와 협업하여 당일 도계육을 활용한 마라양념 제품을 선보이며 차별화를 꾀하고 있습니다.",
-      "relevance_score": 8,
-      "trend_signal": "rising",
-      "key_ingredients": [
-        "치즈",
-        "마라양념",
-        "맥카로니"
-      ],
-      "actionable_insight": "기존 스테디셀러 메뉴에 매운맛이나 마라 등 이색적인 양념을 가미하여 트렌디한 자극을 주는 리뉴얼 및 협업 제품 개발을 검토해야 합니다."
     }
   ],
   "daily_article_counts": {
     "2026-12-07": 78,
     "2026-12-08": 87,
     "2026-12-09": 81,
-    "2026-12-10": 89
+    "2026-12-10": 89,
+    "2026-12-11": 75
   },
   "ai_summary": null
 }
