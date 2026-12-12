@@ -2,25 +2,34 @@
   "week_id": "2026-W50",
   "start_date": "2026-12-07",
   "end_date": "2026-12-13",
-  "total_articles": 410,
+  "total_articles": 466,
   "days_included": [
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
   ],
   "top_keywords": [
     {
-      "keyword": "RMR",
+      "keyword": "식물성 단백질",
       "count": 3
     },
     {
-      "keyword": "K-푸드",
+      "keyword": "외식간편식",
       "count": 2
     },
     {
-      "keyword": "풀무원",
+      "keyword": "RMR",
+      "count": 2
+    },
+    {
+      "keyword": "본격 떡볶이",
+      "count": 2
+    },
+    {
+      "keyword": "이중 압출 공법",
       "count": 2
     },
     {
@@ -28,125 +37,117 @@
       "count": 2
     },
     {
-      "keyword": "단백질",
+      "keyword": "홈파티",
       "count": 2
     },
     {
-      "keyword": "지역 농산물",
+      "keyword": "캐나다 수출",
       "count": 1
     },
     {
-      "keyword": "업사이클링",
+      "keyword": "함양 농식품",
       "count": 1
     },
     {
-      "keyword": "소스 개발",
+      "keyword": "해외 판로 개척",
       "count": 1
     },
     {
-      "keyword": "저당",
+      "keyword": "글로벌 시장",
       "count": 1
     },
     {
-      "keyword": "곶감치즈잼",
+      "keyword": "식물성 치즈",
       "count": 1
     },
     {
-      "keyword": "식물성 버터",
+      "keyword": "옥수수 단백질",
       "count": 1
     },
     {
-      "keyword": "캐슈",
+      "keyword": "제인(zein)",
       "count": 1
     },
     {
-      "keyword": "발효 미생물",
+      "keyword": "물성 개선",
       "count": 1
     },
     {
-      "keyword": "배양물",
+      "keyword": "대체식품",
       "count": 1
     },
     {
-      "keyword": "비건 유제품",
+      "keyword": "엘라그산",
       "count": 1
     },
     {
-      "keyword": "충주씨",
+      "keyword": "폴리페놀",
       "count": 1
     },
     {
-      "keyword": "지역 농특산물",
+      "keyword": "숙취해소",
       "count": 1
     },
     {
-      "keyword": "브랜드 마케팅",
+      "keyword": "알코올분해",
       "count": 1
     },
     {
-      "keyword": "고품질 농산물",
+      "keyword": "기능성원료",
       "count": 1
     },
     {
-      "keyword": "콩 단백질",
+      "keyword": "비건 인증",
       "count": 1
     },
     {
-      "keyword": "풋내",
+      "keyword": "표시광고법",
       "count": 1
     },
     {
-      "keyword": "리폭시게나아제",
+      "keyword": "소비자 기만",
       "count": 1
     },
     {
-      "keyword": "LOX",
-      "count": 1
-    },
-    {
-      "keyword": "식물성 육류",
-      "count": 1
-    },
-    {
-      "keyword": "K-트렌드",
+      "keyword": "인증 범위",
       "count": 1
     }
   ],
   "daily_keyword_freq": {
-    "RMR": 3,
-    "K-푸드": 2,
-    "풀무원": 2,
+    "식물성 단백질": 3,
+    "외식간편식": 2,
+    "RMR": 2,
+    "본격 떡볶이": 2,
+    "이중 압출 공법": 2,
     "간편식": 2,
-    "단백질": 2,
-    "지역 농산물": 1,
-    "업사이클링": 1,
-    "소스 개발": 1,
-    "저당": 1,
-    "곶감치즈잼": 1,
-    "식물성 버터": 1,
-    "캐슈": 1,
-    "발효 미생물": 1,
-    "배양물": 1,
-    "비건 유제품": 1,
-    "충주씨": 1,
-    "지역 농특산물": 1,
-    "브랜드 마케팅": 1,
-    "고품질 농산물": 1,
-    "콩 단백질": 1,
-    "풋내": 1,
-    "리폭시게나아제": 1,
-    "LOX": 1,
-    "식물성 육류": 1,
-    "K-트렌드": 1
+    "홈파티": 2,
+    "캐나다 수출": 1,
+    "함양 농식품": 1,
+    "해외 판로 개척": 1,
+    "글로벌 시장": 1,
+    "식물성 치즈": 1,
+    "옥수수 단백질": 1,
+    "제인(zein)": 1,
+    "물성 개선": 1,
+    "대체식품": 1,
+    "엘라그산": 1,
+    "폴리페놀": 1,
+    "숙취해소": 1,
+    "알코올분해": 1,
+    "기능성원료": 1,
+    "비건 인증": 1,
+    "표시광고법": 1,
+    "소비자 기만": 1,
+    "인증 범위": 1
   },
   "category_totals": {
-    "product": 8,
-    "ingredient": 2,
-    "market": 2,
-    "manufacturing": 3,
-    "other": 58,
-    "consumer": 1,
-    "regulation": 1
+    "market": 4,
+    "ingredient": 3,
+    "regulation": 3,
+    "consumer": 6,
+    "product": 7,
+    "other": 30,
+    "manufacturing": 3
   },
   "highlighted_articles": [
     {
@@ -390,6 +391,54 @@
       "actionable_insight": "전문점 수준의 풍미를 재현하는 소스 배합 기술과 식감을 극대화하는 제조 공정의 결합이 RMR 제품 경쟁력의 핵심입니다."
     },
     {
+      "id": "770c87bc565f",
+      "title": "제인 넣은 식물성 치즈, 12.5cm 당겨도 끊어지지 않았다",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=420951",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-12T20:12:00+09:00",
+      "content": "옥수수 단백질 제인(zein)을 30% 넣어 만든 식물성 치즈 시제품이 실험에서 12.5cm를 당기는 동안 끊어지지 않았다. 비교 대상으로 쓴 체다 치즈도 같은 시험 거리에서 끊어지지 않았지만, 시판 식물성 체다 제품은... ",
+      "search_keyword": "식물성 단백질",
+      "category": "ingredient",
+      "keywords": [
+        "식물성 치즈",
+        "옥수수 단백질",
+        "제인(zein)",
+        "물성 개선",
+        "대체식품"
+      ],
+      "summary": "옥수수 단백질인 제인(zein)을 30% 첨가하여 개발된 식물성 치즈 시제품이 12.5cm까지 늘어나도 끊어지지 않는 우수한 물성을 확보했다. 이는 기존 시판 식물성 치즈의 한계점으로 지적되던 신축성과 물성 탄성 부족 문제를 해결할 수 있는 혁신적인 원료 적용 사례로 평가된다.",
+      "relevance_score": 9,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "제인(zein)",
+        "옥수수 단백질"
+      ],
+      "actionable_insight": "식물성 치즈 및 소스류의 늘어나는 물성(Melt & Stretch) 개선을 위해 옥수수 단백질(제인)의 하이드로콜로이드 대체 원료로서의 적용 검토가 필요합니다."
+    },
+    {
+      "id": "e19f29707c57",
+      "title": "비건 인증 로고, 인증받은 제품에만 붙여야",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=420889",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-12T17:52:00+09:00",
+      "content": "회사 전체가 아니라 제품과 인증 범위가 기준 한 회사에서 일부 제품만 비건 인증을 받았다면 인증 로고도... 식품 광고라면 「식품 등의 표시·광고에 관한 법률」 제8조의 거짓·과장 또는 소비자를 기만하는 표시·광고... ",
+      "search_keyword": "비건 식품",
+      "category": "regulation",
+      "keywords": [
+        "비건 인증",
+        "표시광고법",
+        "소비자 기만",
+        "인증 범위"
+      ],
+      "summary": "회사 전체가 아닌 특정 제품만 비건 인증을 받은 경우, 인증 로고는 해당 인증 범위의 제품에만 부착해야 합니다. 이를 위반할 경우 「식품 등의 표시·광고에 관한 법률」에 따라 거짓·과장 또는 소비자를 기만하는 광고로 처벌받을 수 있습니다. 소스·양념류 R&D 및 마케팅 시 철저한 라벨링 관리와 법규 준수가 필수적입니다.",
+      "relevance_score": 9,
+      "trend_signal": "stable",
+      "key_ingredients": [],
+      "actionable_insight": "비건 소스 제품 개발 및 마케팅 시, 회사 전체 인증이 아닌 개별 제품별 인증 범위를 정확히 확인하고 라벨링 및 로고 표기 규정을 엄수해야 합니다."
+    },
+    {
       "id": "f0016713d0d7",
       "title": "산업부, 수출기업 해외인증 장벽 낮춘다…내년 1월 지원센터 출범",
       "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092206",
@@ -622,56 +671,6 @@
         "참기름"
       ],
       "actionable_insight": "기존 고추장 위주의 비빔면 시장에서 탈피하여, 간장과 향미유(참기름 등)를 조합한 논-고추장(Non-Gochujang) 비빔 소스 개발 및 온장 취식 맞춤형 점도·유화 안정성 연구에 참고할 만한 사례입니다."
-    },
-    {
-      "id": "d268f4cad0a0",
-      "title": "CJ제일제당 상품 개발 넘어 생산공정까지 AI 적용 넓힌다 : 정부 제조혁...",
-      "url": "https://www.huffingtonpost.kr/article/262761",
-      "source": "Naver News",
-      "language": "ko",
-      "published_at": "2026-12-08T17:40:00+09:00",
-      "content": "소비자 트렌드와 시장 데이터를 분석하는 AI 플랫폼 '푸드 AI 360'을 활용하고 있다. 상품 개발에 이어 실제 생산 현장까지 AI 적용 범위를 넓히는 셈이다. CJ제일제당은 앞으로 AI 적용 공정과 분야를 확대하고 식품 제조... ",
-      "search_keyword": "식품 트렌드",
-      "category": "manufacturing",
-      "keywords": [
-        "CJ제일제당",
-        "푸드 AI 360",
-        "생산공정",
-        "상품개발",
-        "제조혁신"
-      ],
-      "summary": "CJ제일제당이 소비자 트렌드 분석용 AI 플랫폼 '푸드 AI 360'의 활용 범위를 상품 개발을 넘어 실제 생산 현장까지 확대하고 있습니다. 소스·양념류 R&D 분야에서도 향후 AI를 통한 레시피 최적화 및 제조 공정 효율화가 더욱 가속화될 전망입니다.",
-      "relevance_score": 8,
-      "trend_signal": "rising",
-      "key_ingredients": [],
-      "actionable_insight": "소스·양념류 개발 시 데이터 기반의 '푸드 AI 360' 같은 플랫폼을 활용해 배합비 최적화 및 양산 공정 연계성을 높이는 방안을 적극 검토해야 합니다."
-    },
-    {
-      "id": "d3c6d00838a5",
-      "title": "K-푸드 열풍에도 내수 중심인 오뚜기···미국서 달라질까",
-      "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425645",
-      "source": "Naver News",
-      "language": "ko",
-      "published_at": "2026-12-08T17:16:00+09:00",
-      "content": "오뚜기는 그간 라면을 중심으로 카레, 소스, 유지류, 가정간편식(HMR) 등 다양한 제품군을 통해 안정적인 내수 매출을 확보해왔다. 하지만 국내 식품 시장의 성장세가 둔화하면서 새로운 성장 동력 확보가 필요한... ",
-      "search_keyword": "HMR 소스",
-      "category": "market",
-      "keywords": [
-        "오뚜기",
-        "K-푸드",
-        "미국 시장",
-        "소스",
-        "내수 중심"
-      ],
-      "summary": "국내 식품 시장의 성장 둔화로 오뚜기가 미국 등 해외 시장 진출을 모색하고 있습니다. 카레, 소스, 유지류 등 기존 내수 중심의 포트폴리오에서 글로벌 경쟁력을 갖춘 소스 및 양념류 제품 개발이 시급한 상황입니다. 해외 현지화 맛 구현과 수출용 규격 대응이 R&D의 핵심 과제로 부각되고 있습니다.",
-      "relevance_score": 8,
-      "trend_signal": "rising",
-      "key_ingredients": [
-        "카레",
-        "소스",
-        "유지류"
-      ],
-      "actionable_insight": "글로벌 시장 공략을 위해 현지 소비자 입맛을 반영한 K-소스 및 양념류의 현지화 레시피 개발과 수출 전용 제품 라인업 확충이 필요합니다."
     }
   ],
   "daily_article_counts": {
@@ -679,7 +678,8 @@
     "2026-12-08": 87,
     "2026-12-09": 81,
     "2026-12-10": 89,
-    "2026-12-11": 75
+    "2026-12-11": 75,
+    "2026-12-12": 56
   },
   "ai_summary": null
 }
