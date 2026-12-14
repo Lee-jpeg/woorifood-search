@@ -1,0 +1,463 @@
+{
+  "week_id": "2026-W51",
+  "start_date": "2026-12-14",
+  "end_date": "2026-12-20",
+  "total_articles": 74,
+  "days_included": [
+    "2026-12-14"
+  ],
+  "top_keywords": [
+    {
+      "keyword": "식물성 단백질",
+      "count": 3
+    },
+    {
+      "keyword": "사찰음식",
+      "count": 2
+    },
+    {
+      "keyword": "신선식품",
+      "count": 2
+    },
+    {
+      "keyword": "1~2인가구",
+      "count": 2
+    },
+    {
+      "keyword": "공사사양조",
+      "count": 2
+    },
+    {
+      "keyword": "HMR",
+      "count": 2
+    },
+    {
+      "keyword": "한식",
+      "count": 1
+    },
+    {
+      "keyword": "김치",
+      "count": 1
+    },
+    {
+      "keyword": "식문화",
+      "count": 1
+    },
+    {
+      "keyword": "인스턴트",
+      "count": 1
+    },
+    {
+      "keyword": "편의점",
+      "count": 1
+    },
+    {
+      "keyword": "유통채널",
+      "count": 1
+    },
+    {
+      "keyword": "상품군 차별화",
+      "count": 1
+    },
+    {
+      "keyword": "쿠팡이츠",
+      "count": 1
+    },
+    {
+      "keyword": "치킨프랜차이즈",
+      "count": 1
+    },
+    {
+      "keyword": "양념치킨",
+      "count": 1
+    },
+    {
+      "keyword": "배달플랫폼",
+      "count": 1
+    },
+    {
+      "keyword": "프로모션",
+      "count": 1
+    },
+    {
+      "keyword": "피스타치오",
+      "count": 1
+    },
+    {
+      "keyword": "땅콩",
+      "count": 1
+    },
+    {
+      "keyword": "필수아미노산",
+      "count": 1
+    },
+    {
+      "keyword": "식이섬유",
+      "count": 1
+    },
+    {
+      "keyword": "저염",
+      "count": 1
+    },
+    {
+      "keyword": "저당",
+      "count": 1
+    },
+    {
+      "keyword": "김장",
+      "count": 1
+    }
+  ],
+  "daily_keyword_freq": {
+    "식물성 단백질": 3,
+    "사찰음식": 2,
+    "신선식품": 2,
+    "1~2인가구": 2,
+    "공사사양조": 2,
+    "HMR": 2,
+    "한식": 1,
+    "김치": 1,
+    "식문화": 1,
+    "인스턴트": 1,
+    "편의점": 1,
+    "유통채널": 1,
+    "상품군 차별화": 1,
+    "쿠팡이츠": 1,
+    "치킨프랜차이즈": 1,
+    "양념치킨": 1,
+    "배달플랫폼": 1,
+    "프로모션": 1,
+    "피스타치오": 1,
+    "땅콩": 1,
+    "필수아미노산": 1,
+    "식이섬유": 1,
+    "저염": 1,
+    "저당": 1,
+    "김장": 1
+  },
+  "category_totals": {
+    "consumer": 6,
+    "market": 5,
+    "ingredient": 3,
+    "product": 7,
+    "manufacturing": 2,
+    "other": 50,
+    "regulation": 1
+  },
+  "highlighted_articles": [
+    {
+      "id": "19e16b09d111",
+      "title": "현대그린푸드, 고령친화우수식품 31종으로 확대···케어푸드 시장 공...",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=162445",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-14T17:40:00+09:00",
+      "content": "최근에는 임산부와 영유아뿐 아니라 저염·저당·고단백 식단을 찾는 일반 소비자까지 대상이 확대되고... 현대그린푸드는 앞으로 푸딩 등 디저트류와 덮밥소스류 등 새로운 유형의 제품을 개발해 향후 3년 내... ",
+      "search_keyword": "저당 소스",
+      "category": "product",
+      "keywords": [
+        "고령친화우수식품",
+        "케어푸드",
+        "덮밥소스류"
+      ],
+      "summary": "현대그린푸드가 고령친화우수식품을 31종으로 확대하며 케어푸드 시장 공략을 강화하고 있다. 향후 저염·저당·고단백 트렌드에 발맞추어 덮밥소스류 및 디저트류 등 새로운 유형의 소스 및 양념 응용 제품 개발이 확대될 전망이다.",
+      "relevance_score": 9,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "저염 원료",
+        "저당 원료",
+        "고단백 소재"
+      ],
+      "actionable_insight": "고령친화 및 건강식을 겨냥한 저염·저당 덮밥소스류 등 신유형 케어푸드 소스 제품의 선제적 연구개발이 필요합니다."
+    },
+    {
+      "id": "92e60b27cf41",
+      "title": "경북도의회, 전국 첫 '식품한류산업 육성 조례안' 상임위 통과",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094136",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-14T15:20:00+09:00",
+      "content": "식품한류산업 브랜드 개발과 할랄·코셔·비건 등 국제 인증 획득, 국제 식품박람회 참가, 해외 소비자의 수요를 반영한 수출 맞춤형 제품 개발 등을 지원할 수 있도록 규정했다. 지역에서 생산된 농수산물이 식품기업의... ",
+      "search_keyword": "비건 식품",
+      "category": "regulation",
+      "keywords": [
+        "식품한류산업",
+        "할랄",
+        "코셔",
+        "비건 인증",
+        "수출 맞춤형 소스"
+      ],
+      "summary": "경북도의회가 전국 최초로 '식품한류산업 육성 조례안'을 통과시키며, 지역 농수산물을 활용한 K-푸드의 글로벌 진출을 제도적으로 뒷받침하게 되었다. 특히 할랄, 코셔, 비건 등 까다로운 국제 인증 획득과 해외 맞춤형 제품 개발에 대한 지원이 강화된다. 이는 소스 및 양념류 기업들에게 글로벌 시장 진입 장벽을 낮추고 수출 다변화를 꾀할 수 있는 중요한 기회가 될 것이다.",
+      "relevance_score": 9,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "국산 농수산물"
+      ],
+      "actionable_insight": "할랄·코셔·비건 인증을 선제적으로 취득하고 글로벌 시장의 니즈를 반영한 수출 맞춤형 소스·양념류 레시피 개발을 서둘러야 합니다."
+    },
+    {
+      "id": "3838414ebab2",
+      "title": "베트남 코코씸, 12월 바리스타용 코코넛밀크 출시…국내 카페·베이커리...",
+      "url": "https://n.news.naver.com/mnews/article/009/0005777781?sid=103",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-14T18:46:00+09:00",
+      "content": "하우스오브신세계 청담과 반얀트리 클럽 앤 스파 서울 등에서 제품을 판매해 온 코코씸은 신제품 출시를... 지방 함량이 17~19%인 조리용 코코넛밀크는 커리와 수프, 소스, 요거트에 쓰이고, 22~24%인 코코넛크림은... ",
+      "search_keyword": "소스 신제품",
+      "category": "product",
+      "keywords": [
+        "코코씸",
+        "코코넛밀크",
+        "바리스타용",
+        "조리용 코코넛밀크",
+        "소스용 원료"
+      ],
+      "summary": "베트남 코코넛 브랜드 코코씸이 12월 바리스타용 코코넛밀크를 출시하며 국내 카페 및 베이커리 시장을 공략한다. 기사에서는 지방 함량별로 조리용(17~19%)은 커리, 수프, 소스 등에, 코코넛크림은 다양한 응용 제품에 활용된다고 소개하고 있다.",
+      "relevance_score": 8,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "코코넛밀크",
+        "코코넛크림"
+      ],
+      "actionable_insight": "동남아풍 소스 및 퓨전 드레싱 개발 시 지방 함량별 코코넛밀크(조리용·크림)의 물성과 점도 특성을 활용한 레시피 접목을 검토해야 합니다."
+    },
+    {
+      "id": "f292a405483b",
+      "title": "한국에서 가장 맛있는 햄버거는 어디?... 젬스톤이앤엠, 대규모 ‘버거...",
+      "url": "https://m.entertain.naver.com/article/241/0003546775",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-14T17:56:00+09:00",
+      "content": "프로그램에서 탄생한 우승 버거와 유명 인사 협업 메뉴, KBC 공식 인증 버거를 비롯해 소스, 밀키트, 가정간편식(HMR) 등의 상품화를 모색한다. 편의점과 프랜차이즈, 배달 플랫폼, 라이브 커머스, 대형 유통사 등과의... ",
+      "search_keyword": "HMR 소스",
+      "category": "product",
+      "keywords": [
+        "햄버거",
+        "소스 상품화",
+        "밀키트",
+        "HMR",
+        "IP 협업"
+      ],
+      "summary": "방송 우승 버거 및 유명 인사와의 협업 메뉴가 소스, 밀키트, HMR 등 다양한 형태로 상품화될 예정이다. 편의점, 프랜차이즈, 대형 유통사 등과의 연계를 통해 외식 메뉴의 가정내 간편식 및 소스 제품화 트렌드가 가속화될 것으로 보인다.",
+      "relevance_score": 8,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "버거 소스",
+        "시그니처 양념"
+      ],
+      "actionable_insight": "방송 및 유명 IP와 연계된 차별화된 시그니처 버거 소스의 HMR 및 밀키트 형태 상품화 가능성을 검토해야 합니다."
+    },
+    {
+      "id": "d87e5b174049",
+      "title": "'K-버거' 글로벌 진출 노린다…젬스톤이앤엠, 8부작 '버거전쟁' 추진",
+      "url": "http://www.queen.co.kr/news/articleView.html?idxno=467929",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-14T17:16:00+09:00",
+      "content": "현재 주요 방송사 및 온라인동영상서비스(OTT) 플랫폼과 편성을 협의 중이며, 향후 우승 버거와 셀럽 협업 메뉴를 비롯해 소스와 가정간편식(HMR) 상품화에 나설 계획이다. 팝업스토어와 페스티벌 등 오프라인... ",
+      "search_keyword": "HMR 소스",
+      "category": "product",
+      "keywords": [
+        "K-버거",
+        "소스",
+        "HMR",
+        "상품화",
+        "셀럽 협업"
+      ],
+      "summary": "젬스톤이앤엠이 추진하는 서바이벌 프로그램 '버거전쟁'의 우승 버거 및 셀럽 협업 메뉴가 향후 소스류 및 가정간편식(HMR)으로 상품화될 예정입니다. 방송 콘텐츠와 연계된 지식재산권(IP) 기반의 소스 개발 및 상업화 기회가 확대될 것으로 전망됩니다.",
+      "relevance_score": 8,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "소스",
+        "시즈닝",
+        "HMR 베이스"
+      ],
+      "actionable_insight": "방송 콘텐츠 기반의 히트 메뉴 및 소스 레시피를 신속하게 대량 생산용 HMR 포뮬러로 전환할 수 있는 대응 체계를 마련해야 합니다."
+    },
+    {
+      "id": "5d42813705a1",
+      "title": "제주인의 밥반찬에서 현대인의 조미료로…젓갈의 변신",
+      "url": "https://www.jejumaeil.net/news/articleView.html?idxno=407744",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-14T16:18:00+09:00",
+      "content": "제주오름젓갈은 30년간 천연 용암동굴에서 젓갈을 숙성하며 품질 유지에 필요한 경험을 축적했다. 신 대표는 &quot;외부와 차단되다 보니 기후나 온도 변화에 영향을 받지 않았다&quot;며 동굴 내부의 습도 역시 자연적으로... ",
+      "search_keyword": "천연 조미료",
+      "category": "manufacturing",
+      "keywords": [
+        "제주오름젓갈",
+        "천연 용암동굴",
+        "저온 숙성",
+        "발효 공정"
+      ],
+      "summary": "제주오름젓갈은 30년간 천연 용암동굴에서 젓갈을 숙성하여 기후와 온도 변화의 영향 없이 일정한 품질을 유지하는 노하우를 축적했습니다. 외부 환경이 차단된 자연 동굴의 항온·항습 환경은 전통 발효식품의 표준화된 제조 공정 구축에 중요한 시사점을 줍니다.",
+      "relevance_score": 8,
+      "trend_signal": "stable",
+      "key_ingredients": [
+        "젓갈",
+        "천일염"
+      ],
+      "actionable_insight": "외부 환경 요인(온·습도)을 배제할 수 있는 천연 동굴 숙성 방식을 벤치마킹하여, 소스·양념류 발효 공정의 품질 균일화 및 표준화 기술 개발에 활용해야 합니다."
+    },
+    {
+      "id": "e304274c3e4b",
+      "title": "완주군, 김장 행사서 저염·저당 식생활 홍보",
+      "url": "https://sjbnews.com/news/news.php?number=895286",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-14T18:51:00+09:00",
+      "content": "현장에서는 김장 나눔 행사장을 찾은 주민들에게 나트륨과 당류 섭취를 줄이는 방법을 안내하고 싱겁게 먹기, 가공식품 섭취 줄이기, 영양성분표 확인하기 등 일상에서 쉽게 실천하는 저염·저당 식생활 수칙을 집중적으로... ",
+      "search_keyword": "저염 식품",
+      "category": "consumer",
+      "keywords": [
+        "저염",
+        "저당",
+        "김장",
+        "나트륨 저감",
+        "건강 식생활"
+      ],
+      "summary": "전북 완주군이 김장 행사를 통해 주민들에게 저염·저당 식생활 수칙을 홍보하며 나트륨과 당류 섭취 줄이기를 독려했다. 이는 김치 및 소스류 시장에서 건강 지향적 로우 포지셔닝(Low-sugar/Low-sodium) 요구가 지속적으로 강화되고 있음을 보여준다.",
+      "relevance_score": 7,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "나트륨",
+        "당류",
+        "소금"
+      ],
+      "actionable_insight": "김치 및 전통 양념류 개발 시 맛의 손실 없이 염도와 당도를 낮추는 저감화 기술 및 대체 소재 적용이 필수적이다."
+    },
+    {
+      "id": "efe0479a6a5f",
+      "title": "사찰음식도 비건과 같지 않아…유제품 사용 확인해야",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=422179",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-14T18:14:00+09:00",
+      "content": "한국사찰음식 공식 홈페이지의 ‘한국사찰음식의 특성’은 사찰음식이 유제품을 제외한 모든 동물성 식품과 오신채를 금한다고 설명한다. 이 기준에서는 우유나 버터 같은 유제품이 비건 식단의 기준과 다를 수 있다.... ",
+      "search_keyword": "비건 식품",
+      "category": "consumer",
+      "keywords": [
+        "사찰음식",
+        "비건",
+        "유제품",
+        "오신채",
+        "동물성 식품"
+      ],
+      "summary": "사찰음식은 일반 비건 식단과 달리 유제품(우유, 버터 등)을 허용하는 기준을 가지고 있어 세심한 원료 확인이 필요하다. 소스 및 양념류 개발 시 엄격한 비건 인증을 목표로 한다면 유제품 혼입 여부를 철저히 검증해야 한다.",
+      "relevance_score": 7,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "유제품",
+        "우유",
+        "버터",
+        "오신채"
+      ],
+      "actionable_insight": "비건 소스 및 양념류 개발 시 사찰음식과 채식주의(비건) 간의 유제품 사용 기준 차이를 인지하고, 타겟층에 맞는 명확한 원료 소싱과 라벨링 전략을 수립해야 합니다."
+    },
+    {
+      "id": "ca41071d0da9",
+      "title": "익산서 고단백 '대단콩' 재배 실증...대체식품 원료 국산화 모색",
+      "url": "https://www.agrinet.co.kr/news/articleView.html?idxno=409681",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-14T17:30:00+09:00",
+      "content": "대단콩은 단백질 함량이 높아 식물성 단백질 소재로 활용할 수 있는 품종이다. 익산시는 이번 재배 결과를 토대로 생산 가능성을 살피고 향후 재배면적 확대와 안정적인 원료 공급 기반을 마련한다는 구상이다. 원료... ",
+      "search_keyword": "식물성 단백질",
+      "category": "ingredient",
+      "keywords": [
+        "대단콩",
+        "식물성 단백질",
+        "국산화",
+        "대체식품",
+        "원료 공급"
+      ],
+      "summary": "익산시가 고단백 품종인 '대단콩'의 재배 실증을 통해 식물성 단백질 원료의 국산화와 안정적인 공급 기반 마련에 나섰다. 소스 및 양념류 R&D 측면에서 고단백 식물성 소재를 활용한 건강 지향형 소스 개발의 원료 다변화에 기여할 것으로 기대된다.",
+      "relevance_score": 7,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "대단콩",
+        "식물성 단백질"
+      ],
+      "actionable_insight": "고단백 식물성 소스 개발 시 국산 대단콩을 대체 원료로 검토하여 차별화된 영양 강화 소스 콘셉트를 기획할 필요가 있습니다."
+    },
+    {
+      "id": "b5232200d993",
+      "title": "[상품털기] 이렇게 맛있는데 한국엔 없다?···중국 가면 '오!감자 토마...",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=162441",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-14T17:16:00+09:00",
+      "content": "오리온은 중국에 진출한 글로벌 식품원료 업체들의 시즈닝(양념)을 두루 테스트하며 짠맛과 신맛의 최적... 오리온 관계자는 &quot;앞으로도 각국의 식문화와 소비 트렌드를 반영한 차별화된 제품을 지속적으로 선보이며 오!... ",
+      "search_keyword": "양념 트렌드",
+      "category": "product",
+      "keywords": [
+        "시즈닝",
+        "토마토맛",
+        "글로벌 식품원료"
+      ],
+      "summary": "오리온은 중국 시장에서 글로벌 식품원료 업체의 시즈닝을 테스트하며 짠맛과 신맛의 최적 조합을 구현한 현지화 제품을 선보이고 있다. 이는 각국의 식문화와 소비 트렌드를 반영한 차별화된 양념 개발 전략의 중요성을 보여준다.",
+      "relevance_score": 7,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "시즈닝",
+        "토마토"
+      ],
+      "actionable_insight": "해외 시장 진출 시 현지 소비자의 입맛을 사로잡기 위해 글로벌 원료 업체의 시즈닝을 활용한 짠맛과 신맛의 최적 배합 연구가 필요합니다."
+    },
+    {
+      "id": "7e287e7a8a76",
+      "title": "고물가 속 홈파티 특수…CU, 플래터 매출653% '폭풍 성장'",
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065599330831663",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-14T16:54:00+09:00",
+      "content": "디핑소스를 동봉했다. 와인을 즐기는 소비자를 겨냥한 치즈 플래터도 3종으로 출시한다. 모임 인원에 따라... CU는 연말 와인 성수기를 겨냥해 자체 와인 브랜드 '음mmm!' 시리즈의 신제품인 피노누아와 리슬링을 각각... ",
+      "search_keyword": "소스 신제품",
+      "category": "product",
+      "keywords": [
+        "홈파티",
+        "플래터",
+        "디핑소스",
+        "와인 페어링"
+      ],
+      "summary": "고물가 속 홈파티 및 연말 와인 성수기를 겨냥한 편의점 플래터 제품군이 급성장하고 있습니다. 특히 소스류가 동봉된 형태의 안주류가 인기를 끌며 간편성과 미식을 동시에 만족시키는 제품 콘셉트가 주목받고 있습니다.",
+      "relevance_score": 7,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "치즈",
+        "디핑소스"
+      ],
+      "actionable_insight": "와인 등 주류와 페어링하기 좋으며, 별도 조리 없이 바로 제공할 수 있는 소스 동봉형 간편 안주 플래터 제품 개발을 확대해야 합니다."
+    },
+    {
+      "id": "fa2c62565fab",
+      "title": "통영로컬 농산물과 전통발효의 만남, 건강한 먹거리로 피어나다",
+      "url": "https://www.newsgn.com/news/articleView.html?idxno=591833",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-14T16:50:00+09:00",
+      "content": "참여 교육생들은 전통발효의 원리와 이해, 천연 조미료 누룩소금 만들기, 시금치 국수 만들기 등 현장에서 바로 적용 가능한 실습 중심의 프로그램을 이수했다. 특히 이날 실습에 활용된 시금치 국수(단체명: 올라운드)는... ",
+      "search_keyword": "천연 조미료",
+      "category": "ingredient",
+      "keywords": [
+        "전통발효",
+        "누룩소금",
+        "천연 조미료",
+        "로컬 농산물"
+      ],
+      "summary": "통영 로컬 농산물을 활용한 전통발효 교육 과정에서 천연 조미료인 누룩소금 제조법이 다뤄졌다. 이는 인공 조미료를 대체하는 건강 지향적 소스 및 양념류 개발에 활용 가능한 실무적 영감을 제공한다.",
+      "relevance_score": 7,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "누룩소금",
+        "천연 조미료",
+        "시금치"
+      ],
+      "actionable_insight": "나트륨 저감화 및 클린 라벨 트렌드에 부합하는 천연 발효 소재(누룩소금 등)를 활용한 소스·양념류 신제품 기획에 적용할 수 있습니다."
+    }
+  ],
+  "daily_article_counts": {
+    "2026-12-14": 74
+  },
+  "ai_summary": null
+}
