@@ -2,147 +2,149 @@
   "week_id": "2026-W51",
   "start_date": "2026-12-14",
   "end_date": "2026-12-20",
-  "total_articles": 151,
+  "total_articles": 229,
   "days_included": [
     "2026-12-14",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "top_keywords": [
-    {
-      "keyword": "오뚜기",
-      "count": 3
-    },
-    {
-      "keyword": "비건",
-      "count": 3
-    },
-    {
-      "keyword": "육수당",
-      "count": 3
-    },
     {
       "keyword": "식물성 단백질",
       "count": 3
     },
     {
-      "keyword": "공예트렌드페어",
+      "keyword": "닭가슴살",
       "count": 2
     },
     {
-      "keyword": "식문화",
+      "keyword": "하림",
       "count": 2
     },
     {
-      "keyword": "소스",
+      "keyword": "페퍼로니",
       "count": 2
     },
     {
-      "keyword": "페퍼 스테이크",
+      "keyword": "컬리너리정원",
       "count": 2
     },
     {
-      "keyword": "반조리",
+      "keyword": "파스타소스",
       "count": 2
     },
     {
-      "keyword": "HMR",
+      "keyword": "신제품",
       "count": 2
     },
     {
-      "keyword": "창고43",
+      "keyword": "컬리",
       "count": 2
     },
     {
-      "keyword": "양념갈비석박지볶음밥",
+      "keyword": "CJ제일제당",
       "count": 2
     },
     {
-      "keyword": "잇 에디션",
+      "keyword": "컬리푸드페스타",
+      "count": 2
+    },
+    {
+      "keyword": "쿠팡이츠",
+      "count": 2
+    },
+    {
+      "keyword": "노브랜드",
+      "count": 2
+    },
+    {
+      "keyword": "간편식",
+      "count": 2
+    },
+    {
+      "keyword": "파스타 소스",
+      "count": 2
+    },
+    {
+      "keyword": "토마토소스",
+      "count": 2
+    },
+    {
+      "keyword": "피자소스",
       "count": 1
     },
     {
-      "keyword": "콜라보레이션",
+      "keyword": "단백질",
       "count": 1
     },
     {
-      "keyword": "글로벌 공급망",
+      "keyword": "단백질 크림",
       "count": 1
     },
     {
-      "keyword": "해외진출",
+      "keyword": "바디케어",
       "count": 1
     },
     {
-      "keyword": "물류 인프라",
+      "keyword": "붕어빵",
       "count": 1
     },
     {
-      "keyword": "잇에디션",
+      "keyword": "팥앙금",
       "count": 1
     },
     {
-      "keyword": "라면그릇",
+      "keyword": "당류",
       "count": 1
     },
     {
-      "keyword": "LG생활건강",
+      "keyword": "식이섬유",
       "count": 1
     },
     {
-      "keyword": "M&A",
+      "keyword": "저당 소스",
       "count": 1
     },
     {
-      "keyword": "해외 수출",
-      "count": 1
-    },
-    {
-      "keyword": "브랜드 인수",
-      "count": 1
-    },
-    {
-      "keyword": "제조AX",
-      "count": 1
-    },
-    {
-      "keyword": "인공지능",
+      "keyword": "식음료 페스타",
       "count": 1
     }
   ],
   "daily_keyword_freq": {
-    "오뚜기": 3,
-    "비건": 3,
-    "육수당": 3,
     "식물성 단백질": 3,
-    "공예트렌드페어": 2,
-    "식문화": 2,
-    "소스": 2,
-    "페퍼 스테이크": 2,
-    "반조리": 2,
-    "HMR": 2,
-    "창고43": 2,
-    "양념갈비석박지볶음밥": 2,
-    "잇 에디션": 1,
-    "콜라보레이션": 1,
-    "글로벌 공급망": 1,
-    "해외진출": 1,
-    "물류 인프라": 1,
-    "잇에디션": 1,
-    "라면그릇": 1,
-    "LG생활건강": 1,
-    "M&A": 1,
-    "해외 수출": 1,
-    "브랜드 인수": 1,
-    "제조AX": 1,
-    "인공지능": 1
+    "닭가슴살": 2,
+    "하림": 2,
+    "페퍼로니": 2,
+    "컬리너리정원": 2,
+    "파스타소스": 2,
+    "신제품": 2,
+    "컬리": 2,
+    "CJ제일제당": 2,
+    "컬리푸드페스타": 2,
+    "쿠팡이츠": 2,
+    "노브랜드": 2,
+    "간편식": 2,
+    "파스타 소스": 2,
+    "토마토소스": 2,
+    "피자소스": 1,
+    "단백질": 1,
+    "단백질 크림": 1,
+    "바디케어": 1,
+    "붕어빵": 1,
+    "팥앙금": 1,
+    "당류": 1,
+    "식이섬유": 1,
+    "저당 소스": 1,
+    "식음료 페스타": 1
   },
   "category_totals": {
-    "product": 15,
-    "market": 5,
-    "other": 40,
-    "manufacturing": 3,
-    "ingredient": 7,
-    "consumer": 7
+    "product": 6,
+    "other": 55,
+    "consumer": 5,
+    "market": 8,
+    "regulation": 2,
+    "manufacturing": 1,
+    "ingredient": 1
   },
   "highlighted_articles": [
     {
@@ -247,6 +249,33 @@
         "매운맛 시즈닝"
       ],
       "actionable_insight": "전통적인 매운맛에 크림류를 결합하여 매운맛의 강도를 조절하고 부드러움을 더한 K-소스 및 시랸용 양념 제형 개발에 주목해야 합니다."
+    },
+    {
+      "id": "59d7fe9c0e2e",
+      "title": "식품표시 불신 1위 '표시가 너무 많아서...청소년 31% 매주 '제로음료' ...",
+      "url": "http://www.foodnews.co.kr/news/articleView.html?idxno=121456",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-17T12:02:00+09:00",
+      "content": "대한민국 소비자의 식생활 패러다임이 건강 관리 중심의 규칙성을 회복하는 동시에, 저당ㆍ저칼로리를... 3%), 제로소스(성인 30.1%, 청소년 40.0%), 제로주류(성인 29.5%) 순으로 집계됐다. 특히 섭취 빈도에서... ",
+      "search_keyword": "저당 소스",
+      "category": "consumer",
+      "keywords": [
+        "제로소스",
+        "저당",
+        "저칼로리",
+        "청소년",
+        "식생활 패러다임"
+      ],
+      "summary": "최근 소비자의 식생활은 건강 관리를 중심으로 저당 및 저칼로리 제품을 선호하는 경향이 뚜렷해지고 있습니다. 특히 청소년과 성인층을 중심으로 제로소스와 제로음료 등의 섭취 빈도가 급증하며 관련 시장이 빠르게 성장하고 있습니다. 소스·양념류 R&D 측면에서 저당·저칼로리 구현과 타겟층 맞춤형 제형 개발의 중요성이 커지고 있습니다.",
+      "relevance_score": 9,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "저당",
+        "저칼로리",
+        "감미료"
+      ],
+      "actionable_insight": "청소년 및 성인층의 제로소스 수요 급증에 맞춰 맛과 풍미를 유지하면서도 당류와 칼로리를 낮춘 차세대 저당 소스 포트폴리오를 선제적으로 구축해야 합니다."
     },
     {
       "id": "3838414ebab2",
@@ -637,38 +666,12 @@
         "마리네이드 소스"
       ],
       "actionable_insight": "2030세대의 홈스토랑 수요를 타겟으로 집에서 전문점 수준의 풍미를 낼 수 있는 프리미엄 시즈닝 및 마리네이드 소스 제품 개발이 필요합니다."
-    },
-    {
-      "id": "e304274c3e4b",
-      "title": "완주군, 김장 행사서 저염·저당 식생활 홍보",
-      "url": "https://sjbnews.com/news/news.php?number=895286",
-      "source": "Naver News",
-      "language": "ko",
-      "published_at": "2026-12-14T18:51:00+09:00",
-      "content": "현장에서는 김장 나눔 행사장을 찾은 주민들에게 나트륨과 당류 섭취를 줄이는 방법을 안내하고 싱겁게 먹기, 가공식품 섭취 줄이기, 영양성분표 확인하기 등 일상에서 쉽게 실천하는 저염·저당 식생활 수칙을 집중적으로... ",
-      "search_keyword": "저염 식품",
-      "category": "consumer",
-      "keywords": [
-        "저염",
-        "저당",
-        "김장",
-        "나트륨 저감",
-        "건강 식생활"
-      ],
-      "summary": "전북 완주군이 김장 행사를 통해 주민들에게 저염·저당 식생활 수칙을 홍보하며 나트륨과 당류 섭취 줄이기를 독려했다. 이는 김치 및 소스류 시장에서 건강 지향적 로우 포지셔닝(Low-sugar/Low-sodium) 요구가 지속적으로 강화되고 있음을 보여준다.",
-      "relevance_score": 7,
-      "trend_signal": "rising",
-      "key_ingredients": [
-        "나트륨",
-        "당류",
-        "소금"
-      ],
-      "actionable_insight": "김치 및 전통 양념류 개발 시 맛의 손실 없이 염도와 당도를 낮추는 저감화 기술 및 대체 소재 적용이 필수적이다."
     }
   ],
   "daily_article_counts": {
     "2026-12-14": 74,
-    "2026-12-16": 77
+    "2026-12-16": 77,
+    "2026-12-17": 78
   },
   "ai_summary": null
 }
