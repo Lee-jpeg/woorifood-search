@@ -2,149 +2,148 @@
   "week_id": "2026-W51",
   "start_date": "2026-12-14",
   "end_date": "2026-12-20",
-  "total_articles": 229,
+  "total_articles": 314,
   "days_included": [
     "2026-12-14",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
   "top_keywords": [
+    {
+      "keyword": "파스타소스",
+      "count": 3
+    },
+    {
+      "keyword": "컬리푸드페스타",
+      "count": 3
+    },
+    {
+      "keyword": "마라탕",
+      "count": 3
+    },
+    {
+      "keyword": "건강식품",
+      "count": 3
+    },
+    {
+      "keyword": "닭양쌈",
+      "count": 3
+    },
+    {
+      "keyword": "닭가슴살",
+      "count": 3
+    },
     {
       "keyword": "식물성 단백질",
       "count": 3
     },
     {
-      "keyword": "닭가슴살",
-      "count": 2
-    },
-    {
-      "keyword": "하림",
-      "count": 2
-    },
-    {
-      "keyword": "페퍼로니",
-      "count": 2
+      "keyword": "벤처기업협회",
+      "count": 3
     },
     {
       "keyword": "컬리너리정원",
       "count": 2
     },
     {
-      "keyword": "파스타소스",
+      "keyword": "대상 청정원",
       "count": 2
     },
     {
-      "keyword": "신제품",
+      "keyword": "카무트 효소",
       "count": 2
     },
     {
-      "keyword": "컬리",
+      "keyword": "해외수출",
       "count": 2
     },
     {
-      "keyword": "CJ제일제당",
+      "keyword": "그레인온",
       "count": 2
     },
     {
-      "keyword": "컬리푸드페스타",
+      "keyword": "양배추",
       "count": 2
     },
     {
-      "keyword": "쿠팡이츠",
+      "keyword": "저탄수화물",
       "count": 2
     },
     {
-      "keyword": "노브랜드",
+      "keyword": "수출",
       "count": 2
     },
     {
-      "keyword": "간편식",
+      "keyword": "팜스킨",
       "count": 2
     },
     {
-      "keyword": "파스타 소스",
+      "keyword": "소스·양념",
       "count": 2
     },
     {
-      "keyword": "토마토소스",
-      "count": 2
-    },
-    {
-      "keyword": "피자소스",
+      "keyword": "유통사 전용 브랜드",
       "count": 1
     },
     {
-      "keyword": "단백질",
+      "keyword": "신제품 출시",
       "count": 1
     },
     {
-      "keyword": "단백질 크림",
+      "keyword": "리뉴얼",
       "count": 1
     },
     {
-      "keyword": "바디케어",
+      "keyword": "테이스팅",
       "count": 1
     },
     {
-      "keyword": "붕어빵",
+      "keyword": "트레이더스",
       "count": 1
     },
     {
-      "keyword": "팥앙금",
+      "keyword": "창고형 할인점",
       "count": 1
     },
     {
-      "keyword": "당류",
-      "count": 1
-    },
-    {
-      "keyword": "식이섬유",
-      "count": 1
-    },
-    {
-      "keyword": "저당 소스",
-      "count": 1
-    },
-    {
-      "keyword": "식음료 페스타",
+      "keyword": "PB 상품",
       "count": 1
     }
   ],
   "daily_keyword_freq": {
+    "파스타소스": 3,
+    "컬리푸드페스타": 3,
+    "마라탕": 3,
+    "건강식품": 3,
+    "닭양쌈": 3,
+    "닭가슴살": 3,
     "식물성 단백질": 3,
-    "닭가슴살": 2,
-    "하림": 2,
-    "페퍼로니": 2,
+    "벤처기업협회": 3,
     "컬리너리정원": 2,
-    "파스타소스": 2,
-    "신제품": 2,
-    "컬리": 2,
-    "CJ제일제당": 2,
-    "컬리푸드페스타": 2,
-    "쿠팡이츠": 2,
-    "노브랜드": 2,
-    "간편식": 2,
-    "파스타 소스": 2,
-    "토마토소스": 2,
-    "피자소스": 1,
-    "단백질": 1,
-    "단백질 크림": 1,
-    "바디케어": 1,
-    "붕어빵": 1,
-    "팥앙금": 1,
-    "당류": 1,
-    "식이섬유": 1,
-    "저당 소스": 1,
-    "식음료 페스타": 1
+    "대상 청정원": 2,
+    "카무트 효소": 2,
+    "해외수출": 2,
+    "그레인온": 2,
+    "양배추": 2,
+    "저탄수화물": 2,
+    "수출": 2,
+    "팜스킨": 2,
+    "소스·양념": 2,
+    "유통사 전용 브랜드": 1,
+    "신제품 출시": 1,
+    "리뉴얼": 1,
+    "테이스팅": 1,
+    "트레이더스": 1,
+    "창고형 할인점": 1,
+    "PB 상품": 1
   },
   "category_totals": {
-    "product": 6,
-    "other": 55,
-    "consumer": 5,
-    "market": 8,
-    "regulation": 2,
-    "manufacturing": 1,
-    "ingredient": 1
+    "product": 11,
+    "market": 10,
+    "consumer": 4,
+    "other": 57,
+    "ingredient": 3
   },
   "highlighted_articles": [
     {
@@ -276,6 +275,32 @@
         "감미료"
       ],
       "actionable_insight": "청소년 및 성인층의 제로소스 수요 급증에 맞춰 맛과 풍미를 유지하면서도 당류와 칼로리를 낮춘 차세대 저당 소스 포트폴리오를 선제적으로 구축해야 합니다."
+    },
+    {
+      "id": "611af26311bc",
+      "title": "동원그룹, '컬리푸드페스타 2026'출격…단백질 식품 알리기",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307561",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T10:02:00+09:00",
+      "content": "동원홈푸드 관계자는 &quot;디핑소스와 한식 양념에 이어 토마토 파스타소스까지 저당 제품군을 넓혔다&quot;며 &quot;일상 요리의 당 섭취 부담을 줄이도록 저당 조리소스 라인업을 지속 확대할 것&quot;이라고 밝혔다.",
+      "search_keyword": "저당 소스",
+      "category": "product",
+      "keywords": [
+        "동원홈푸드",
+        "저당 조리소스",
+        "디핑소스",
+        "한식 양념",
+        "토마토 파스타소스"
+      ],
+      "summary": "동원홈푸드가 디핑소스와 한식 양념에 이어 토마토 파스타소스까지 저당 제품군을 확장하며 일상 요리의 당 섭취 부담을 줄이는 저당 조리소스 라인업을 지속적으로 강화하고 있다. 이는 소스 및 양념류 시장에서 건강 지향적 소비 트렌드에 대응한 R&D 전략의 확대를 보여준다.",
+      "relevance_score": 9,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "당류",
+        "저당 감미료"
+      ],
+      "actionable_insight": "디핑소스, 한식 양념을 넘어 파스타소스까지 저당화가 가속화되고 있으므로, 다양한 소스 카테고리에서 맛과 점성을 유지하는 저당 제형 기술 개발이 필수적이다."
     },
     {
       "id": "3838414ebab2",
@@ -640,38 +665,13 @@
         "고기"
       ],
       "actionable_insight": "소스 및 양념류 R&D 시, 매장 조리의 편의성을 극대화할 수 있는 고품질의 '원팩(One-pack)형 액상 육수 및 양념 배합' 기술 개발에 집중해야 합니다."
-    },
-    {
-      "id": "eac0e8ad375c",
-      "title": "“고물가에 집밥이라도 고급화” 백화점 식품관서 장보는 2030",
-      "url": "https://n.news.naver.com/mnews/article/016/0002737723?sid=101",
-      "source": "Naver News",
-      "language": "ko",
-      "published_at": "2026-12-16T11:22:00+09:00",
-      "content": "‘홈스토랑’ 트렌드가 반영된 결과로 풀이된다. 정육 코너에서는 집에서 바로 구워 먹을 수 있는 고기를 찾는 젊은 고객이 늘었다. 특히, 스테이크용 소고기나 양념·시즈닝이 돼 있어 굽기만 하면 되는 정육 판매가... ",
-      "search_keyword": "양념 트렌드",
-      "category": "consumer",
-      "keywords": [
-        "홈스토랑",
-        "시즈닝육",
-        "2지요30세대",
-        "간편조리"
-      ],
-      "summary": "고물가 속 외식 대신 집밥을 고급화하려는 2030세대의 '홈스토랑' 트렌드가 확산되고 있습니다. 백화점 식품관을 중심으로 조리가 간편한 양념육 및 시즈닝 정육 제품의 수요가 증가하고 있습니다.",
-      "relevance_score": 8,
-      "trend_signal": "rising",
-      "key_ingredients": [
-        "시즈닝",
-        "복합 양념",
-        "마리네이드 소스"
-      ],
-      "actionable_insight": "2030세대의 홈스토랑 수요를 타겟으로 집에서 전문점 수준의 풍미를 낼 수 있는 프리미엄 시즈닝 및 마리네이드 소스 제품 개발이 필요합니다."
     }
   ],
   "daily_article_counts": {
     "2026-12-14": 74,
     "2026-12-16": 77,
-    "2026-12-17": 78
+    "2026-12-17": 78,
+    "2026-12-18": 85
   },
   "ai_summary": null
 }
