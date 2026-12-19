@@ -1,0 +1,1956 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T03:41:25.716605+00:00",
+  "total_articles": 63,
+  "category_counts": {
+    "ingredient": 4,
+    "regulation": 4,
+    "market": 3,
+    "other": 40,
+    "product": 9,
+    "consumer": 3
+  },
+  "top_keywords": [
+    {
+      "keyword": "홈파티",
+      "count": 2
+    },
+    {
+      "keyword": "저당",
+      "count": 2
+    },
+    {
+      "keyword": "농산물 업사이클링",
+      "count": 1
+    },
+    {
+      "keyword": "규격 외 농산물",
+      "count": 1
+    },
+    {
+      "keyword": "액상형 천연 조미료",
+      "count": 1
+    },
+    {
+      "keyword": "부산물 활용",
+      "count": 1
+    },
+    {
+      "keyword": "친환경 R&D",
+      "count": 1
+    },
+    {
+      "keyword": "자연회복",
+      "count": 1
+    },
+    {
+      "keyword": "주민참여",
+      "count": 1
+    },
+    {
+      "keyword": "환경부문",
+      "count": 1
+    },
+    {
+      "keyword": "ESG경영",
+      "count": 1
+    },
+    {
+      "keyword": "원료수급",
+      "count": 1
+    },
+    {
+      "keyword": "일본증시",
+      "count": 1
+    },
+    {
+      "keyword": "식품업종",
+      "count": 1
+    },
+    {
+      "keyword": "투자동향",
+      "count": 1
+    },
+    {
+      "keyword": "고카페인",
+      "count": 1
+    },
+    {
+      "keyword": "식품등의표시광고법",
+      "count": 1
+    },
+    {
+      "keyword": "라벨링",
+      "count": 1
+    },
+    {
+      "keyword": "카페인함량",
+      "count": 1
+    },
+    {
+      "keyword": "동지팥죽",
+      "count": 1
+    },
+    {
+      "keyword": "쓴맛 제거",
+      "count": 1
+    },
+    {
+      "keyword": "식이섬유",
+      "count": 1
+    },
+    {
+      "keyword": "나트륨 배출",
+      "count": 1
+    },
+    {
+      "keyword": "에드워드 리 셰프",
+      "count": 1
+    },
+    {
+      "keyword": "자메이카 소스",
+      "count": 1
+    }
+  ],
+  "highlighted_articles": [
+    {
+      "id": "4618488b3a51",
+      "title": "후무스 샌드위치에 타코 호빵까지…식탁으로 들어온 세계의 맛",
+      "url": "https://n.news.naver.com/mnews/article/119/0003168253?sid=101",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T08:15:00+09:00",
+      "content": "식품·외식업계가 익숙한 메뉴에 세계 각국의 맛을 더하고 있다. 샌드위치에 중동식 후무스를 바르고, 겨울 간식인 호빵에 멕시코식 살사 소스를 넣는 식이다. 배달의민족 ‘2025 외식업트렌드 Vol.2’에 따르면 타코 판매... ",
+      "search_keyword": "식품 트렌드",
+      "category": "product",
+      "keywords": [
+        "후무스",
+        "타코 호빵",
+        "살사 소스",
+        "세계의 맛",
+        "융합 소스"
+      ],
+      "summary": "식품·외식업계가 전통적인 메뉴에 중동식 후무스나 멕시코식 살사 소스 등 이국적인 세계 요리의 소스를 접목한 제품을 잇달아 선보이고 있다. 익숙한 제형에 새로운 향미를 더해 소비자 호기심을 자극하는 트렌드가 확산 중이다. 소스 R&D 관점에서 이국적 시즈닝과 전통 베이스의 결합이 핵심 차별화 요소로 작용하고 있다.",
+      "relevance_score": 9,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "후무스",
+        "살사 소스"
+      ],
+      "actionable_insight": "전통 간식 및 대중적 베이스 제품에 중동·남미 등 이국적인 소스를 접목하여 새로운 풍미를 창출하는 R&D 전략이 필요합니다."
+    },
+    {
+      "id": "89eecd53ca1f",
+      "title": "경기도농수산진흥원, 2026 농산물 업사이클링 성과 '푸짐'",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2033111",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T12:34:00+09:00",
+      "content": "이를 통해 △감자 부산물을 활용한 자연분해 위생장갑 △규격 외 포도·배를 활용한 발포정 음료 △쌀겨를 활용한 천연 클레이 △버섯 균사체를 활용한 대체커피 △규격 외 양파·무 등을 활용한 액상형 천연 조미료 등... ",
+      "search_keyword": "천연 조미료",
+      "category": "ingredient",
+      "keywords": [
+        "농산물 업사이클링",
+        "규격 외 농산물",
+        "액상형 천연 조미료",
+        "부산물 활용",
+        "친환경 R&D"
+      ],
+      "summary": "경기도농수산진흥원이 추진한 2026년 농산물 업사이클링 사업을 통해 규격 외 양파와 무 등을 활용한 액상형 천연 조미료 등 다양한 부산물 활용 제품이 개발되었습니다. 이는 버려지는 농산 부산물을 고부가가치 식품 원료로 전환하는 친환경 R&D 트렌드를 보여줍니다. 소스·양념류 분야에서 지속가능성과 원가 절감을 동시에 잡을 수 있는 천연 조미 소재 개발 가능성을 시사합니다.",
+      "relevance_score": 8,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "양파",
+        "무"
+      ],
+      "actionable_insight": "규격 외 농산물을 활용한 액상형 천연 조미료 제조 공정 및 부산물 업사이클링 소재화 연구를 적극 검토해야 합니다."
+    },
+    {
+      "id": "50f571417e3a",
+      "title": "밥에 비비고 김과 '찰떡궁합'…美 홀린 '고추참치'[K홀릭]",
+      "url": "https://n.news.naver.com/mnews/article/277/0005858554?sid=104",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T08:30:00+09:00",
+      "content": "그런가 하면 고추참치 등 양념 참치캔이 포함된 '기타' 참치캔의 대미 수출도 큰 폭으로 증가했다.... 업체는 &quot;틱톡에서 확산한 참치와 밥 트렌드에는 Z세대와 단백질 섭취를 중시하는 소비자, 새로운 요리에 도전하는... ",
+      "search_keyword": "양념 트렌드",
+      "category": "consumer",
+      "keywords": [
+        "고추참치",
+        "양념참치캔",
+        "Z세대",
+        "단백질",
+        "미국수출"
+      ],
+      "summary": "미국 시장에서 Z세대를 중심으로 틱톡을 통해 고추참치와 밥을 함께 즐기는 트렌드가 확산되면서 양념 참치캔의 대미 수출이 급증하고 있습니다. 고단백 건강 트렌드와 맞물려 소스·양념류가 가미된 HMR 제품의 현지화 가능성을 보여줍니다.",
+      "relevance_score": 8,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "참치",
+        "고추소스",
+        "양념"
+      ],
+      "actionable_insight": "글로벌 Z세대의 숏폼 플랫폼 트렌드를 겨냥한 매운맛 소스 기반의 고단백 간편 조리용 양념 캔 제품 개발을 검토해야 합니다."
+    },
+    {
+      "id": "c7018b1f149e",
+      "title": "맛집의 레시피가 집으로, 온라인의 취향이 오프라인으로…‘컬리푸드페...",
+      "url": "https://www.venturesquare.net/1138612/",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T08:00:00+09:00",
+      "content": "그로서리 구역에서는 프리미엄 오일과 소스, 파스타 등 집밥의 완성도를 높이는 식재료를, 신선·샐러드와... 대형 식품기업에는 신제품과 브랜드를 소비자에게 직접 알릴 수 있는 기회인 동시에 중소 식품 브랜드와 로컬... ",
+      "search_keyword": "소스 신제품",
+      "category": "market",
+      "keywords": [
+        "프리미엄 소스",
+        "집밥 식재료",
+        "컬리푸드페스타",
+        "로컬 브랜드",
+        "HMR"
+      ],
+      "summary": "오프라인으로 확장된 온라인 미식 트렌드 속에서 프리미엄 소스와 식재료의 수요가 증가하고 있습니다. 대형 및 중소 식품 브랜드 모두 소비자 접점을 확대하며 차별화된 맛의 구현이 중요해지고 있습니다.",
+      "relevance_score": 8,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "프리미엄 오일",
+        "소스",
+        "파스타"
+      ],
+      "actionable_insight": "소비자의 미식 수준 향상에 발맞춰 집밥의 완성도를 높일 수 있는 고부가가치 프리미엄 소스 및 로컬 맛집 레시피 기반의 제품 개발을 강화해야 합니다."
+    },
+    {
+      "id": "98c7aad848e5",
+      "title": "외식 한 끼 값에 스테이크·피자·디저트까지…크리스마스 홈파티 뜬다...",
+      "url": "https://n.news.naver.com/mnews/article/008/0005457587?sid=101",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T08:00:00+09:00",
+      "content": "집에서도 레스토랑 못지않은 근사한 식탁을 차릴 수 있도록 인기 가정간편식(HMR)을 한데 모았다. 대표 상품은... 면과 소스의 조합에 따라 다양한 스타일의 홈파스타를 즐길 수 있도록 선택의 폭을 넓혔다. 파스타는 외식... ",
+      "search_keyword": "HMR 소스",
+      "category": "product",
+      "keywords": [
+        "가정간편식",
+        "홈파스타",
+        "소스",
+        "홈파티"
+      ],
+      "summary": "외식 물가 상승으로 집에서 레스토랑 수준의 요리를 즐기는 크리스마스 홈파티 트렌드가 확산하고 있습니다. 특히 면과 소스의 조합을 달리해 다양한 스타일을 연출할 수 있는 홈파스타 제품군이 주목받고 있습니다. R&D 관점에서는 소비자가 집에서도 간편하게 전문점의 맛을 구현할 수 있도록 차별화된 풍미의 소스 개발이 중요해지고 있습니다.",
+      "relevance_score": 8,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "파스타 소스",
+        "면"
+      ],
+      "actionable_insight": "간편하면서도 외식 전문점의 깊은 풍미를 낼 수 있는 원소스 멀티유즈형 파스타 소스 개발에 집중해야 합니다."
+    },
+    {
+      "id": "122ce150a10c",
+      "title": "&quot;겨울엔 스테이크지“ 피자·샌드위치로 맛보는 스테이크 신메뉴 '풍성...",
+      "url": "https://n.news.naver.com/mnews/article/003/0014393591?sid=103",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T07:00:00+09:00",
+      "content": "토마토 라구 소스와 화이트 라구 소스로 감칠맛과 부드러움을 살리고 페퍼 스테이크 토핑을 가득 얹었다.... 메뉴를 찾는 고객을 위한 신제품 출시가 이어지고 있다&quot;면서 &quot;다양한 스테이크 메뉴를 즐기길 바란다&quot;고 말했다.",
+      "search_keyword": "소스 신제품",
+      "category": "product",
+      "keywords": [
+        "스테이크 신메뉴",
+        "토마토 라구 소스",
+        "화이트 라구 소스",
+        "페퍼 스테이크",
+        "피자·샌드위치"
+      ],
+      "summary": "겨울 시즌을 맞아 스테이크를 활용한 피자와 샌드위치 신제품 출시가 활발하다. 특히 감칠맛을 더하는 토마토 라구 소스와 부드러운 화이트 라구 소스가 페퍼 스테이크 토핑과 어우러져 육류 메뉴의 풍미를 극대화하고 있다.",
+      "relevance_score": 8,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "토마토 라구 소스",
+        "화이트 라구 소스",
+        "페퍼 스테이크"
+      ],
+      "actionable_insight": "겨울철 육류 및 스테이크 메뉴와 조화가 좋은 라구 소스 기반의 복합 감칠맛 소스 개발을 검토해야 합니다."
+    },
+    {
+      "id": "3e985a5837ac",
+      "title": "이디야커피, 떡·호떡으로 디저트 시장 공략…익숙함에 차별화 입혔다",
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065546659440245",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T02:14:00+09:00",
+      "content": "글로벌 소스 브랜드 하인즈와 협업한 제품으로, 전통 설기에 피자와 콘치즈 맛을 결합한 것이 특징이다. 특히... SNS와 숏폼 콘텐츠, 디저트 전문점의 인기 메뉴를 분석해 신제품 기획에 활용하고 있다. 맛과 식감뿐 아니라... ",
+      "search_keyword": "소스 신제품",
+      "category": "product",
+      "keywords": [
+        "하인즈",
+        "소스 협업",
+        "피자맛",
+        "콘치즈맛",
+        "디저트 R&D"
+      ],
+      "summary": "이디야커피가 글로벌 소스 브랜드 하인즈와의 협업을 통해 전통 떡 디저트에 피자와 콘치즈 맛을 접목한 신제품을 선보였다. SNS와 디저트 전문점의 인기 메뉴 분석을 기반으로 익숙한 전통 식재료에 대중적인 소스 풍미를 더해 차별화된 맛과 식감을 구현한 것이 특징이다.",
+      "relevance_score": 8,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "설기",
+        "하인즈 소스",
+        "피자 토핑",
+        "콘치즈"
+      ],
+      "actionable_insight": "전통 K-디저트의 글로벌 경쟁력 확보를 위해 이종 브랜드 간 소스 협업을 통한 퓨전 풍미 설계와 대중적 맛의 결합 전략이 요구됩니다."
+    },
+    {
+      "id": "50eb9e818d30",
+      "title": "GS25, 145kcal에 단백질 15g 담은 '닭양쌈' 선봬…웰니스 수요 공략",
+      "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=216878",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T19:42:00+09:00",
+      "content": "주요 트렌드로 제시됐다. GS25는 이러한 소비 흐름에 맞춰 열량과 단백질 함량을 함께 고려한 닭양쌈을 기획했다. 닭양쌈은 밀가루 대신 양배추를 활용해 양념한 닭가슴살을 감싼 제품이다. 양배추를 육수에 삶아... ",
+      "search_keyword": "양념 트렌드",
+      "category": "product",
+      "keywords": [
+        "닭양쌈",
+        "저칼로리 단백질",
+        "양배추 쌈",
+        "닭가슴살 양념"
+      ],
+      "summary": "GS25가 출시한 '닭양쌈'은 밀가루 피 대신 양배추를 사용하여 저칼로리(145kcal)와 고단백(15g)을 동시에 충족하는 웰니스 간편식이다. 육수에 삶은 양배추로 양념된 닭가슴살을 감싸 식감과 건강을 모두 잡은 것이 특징이다. 소스/양념류 관점에서는 저칼로리 식단에 적합한 특제 양념 소스 개발과 원료 간의 조합이 돋보인다.",
+      "relevance_score": 8,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "양배추",
+        "닭가슴살",
+        "양념 소스"
+      ],
+      "actionable_insight": "밀가루 대체 원료(채소 피)와 조합하여 저칼로리 구현이 가능한 저당·저염 소스 및 마리네이드 기술 개발 필요"
+    },
+    {
+      "id": "8a679ff80804",
+      "title": "[유통가 패트롤] 집으로 들어온 연말 외식...홈파티 수요 공략",
+      "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148592",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T09:00:00+09:00",
+      "content": "GS25는 연말을 맞아 에드워드 리 셰프와 협업한 신제품 2종도 선보였다. 바비큐 치킨 스테이크를 중심으로 다양한 반찬을 담은 도시락과 자메이카 소스를 입힌 통닭다리와 크림파스타를 조합한 상품이다. 전문 셰프의... ",
+      "search_keyword": "소스 신제품",
+      "category": "product",
+      "keywords": [
+        "에드워드 리 셰프",
+        "자메이카 소스",
+        "홈파티"
+      ],
+      "summary": "GS25가 연말 홈파티 수요를 겨냥해 스타 셰프인 에드워드 리와 협업한 신제품을 출시했다. 특히 자메이카 소스를 활용한 통닭다리와 크림파스타 조합으로 이국적인 풍미의 외식 메뉴를 가정간편식(HMR)으로 구현한 것이 특징이다.",
+      "relevance_score": 7,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "자메이카 소스",
+        "크림파스타 소스"
+      ],
+      "actionable_insight": "스타 셰프 협업을 통해 이국적이고 대중적인 소스(자메이카 풍 등)를 접목한 연말 홈파티용 간편식 개발을 검토해야 합니다."
+    },
+    {
+      "id": "879e22ff4495",
+      "title": "3배 커진 오예스에 전복 넣은 햄버거까지…연말 먹거리 경쟁",
+      "url": "https://n.news.naver.com/mnews/article/022/0004184241?sid=101",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T08:51:00+09:00",
+      "content": "실제 신제품으로 나왔다. 햄버거에는 전복과 랍스터가 들어갔고, 구수한 보리차는 탄산음료로 변신했다.... 전복과 전복 내장으로 만든 소스를 넣은 ‘게우 버거’, 랍스터와 새우에 직화로 구운 와퍼 패티를 곁들인... ",
+      "search_keyword": "소스 신제품",
+      "category": "product",
+      "keywords": [
+        "전복내장소스",
+        "이색컬래버레이션",
+        "프리미엄햄버거"
+      ],
+      "summary": "연말 시즌을 맞아 프리미엄 식재료인 전복과 랍스터를 활용한 이색 신제품이 출시되었습니다. 특히 전복 내장을 활용한 소스 등 대중성과 고급화를 동시에 잡는 소스 개발 경향이 두드러지고 있습니다.",
+      "relevance_score": 7,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "전복",
+        "전복내장",
+        "랍스터"
+      ],
+      "actionable_insight": "해산물 내장류(게우 등)의 특유의 풍미를 살린 차별화된 프리미엄 소스 및 이색 원료 조합 개발에 주목해야 합니다."
+    },
+    {
+      "id": "6632c1e07d87",
+      "title": "&quot;혈당 낮추고 고단백&quot;…5060세대 푹 빠진 '제로 요거트' 폭풍성장",
+      "url": "https://n.news.naver.com/mnews/article/277/0005858552?sid=101",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T08:21:00+09:00",
+      "content": "'헬시플레저(Healthy Pleasure)'와 '저속노화' 트렌드로 인해 가볍게 식사하려는 수요가 늘면서 고단백·저당의... 업계 관계자는 &quot;기존 유업계 뿐만 아니라 건강기능식품 업체 등도 발효유 시장에 진출하고 있다&quot;며... ",
+      "search_keyword": "식품 트렌드",
+      "category": "consumer",
+      "keywords": [
+        "헬시플레저",
+        "저당",
+        "고단백",
+        "발효유",
+        "제로 요거트"
+      ],
+      "summary": "헬시플레저와 저속노화 트렌드로 인해 5060세대를 중심으로 고단백·저당 발효유 시장이 폭풍 성장하고 있다. 유업계뿐만 아니라 건강기능식품 업체까지 시장에 진입하며 저당·기능성 원료 활용 수요가 급증하는 추세다. 소스 및 양념류 R&D에서도 이러한 건강 지향적 트렌드를 접목한 저당·고단백 소스 개발에 시사점을 준다.",
+      "relevance_score": 7,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "단백질",
+        "당류 저감 소재"
+      ],
+      "actionable_insight": "저당 및 고단백 콘셉트를 소스·양념류에 적용하여 건강 지향적 소비자층을 타겟팅한 제품 개발을 검토해야 합니다."
+    },
+    {
+      "id": "fb2f6eecec89",
+      "title": "[주말에 뭐먹지] &quot;닭가슴살이 이렇게 두툼하다고?&quot;...맛까지 챙긴 CJ '밸...",
+      "url": "https://www.techm.kr/news/articleView.html?idxno=158515",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T08:00:00+09:00",
+      "content": "순한 커리 소스에 닭고기가 큼직하게 들어 있고, 닭가슴살이 퍽퍽한 느낌 없이 촉촉해서 장조림 같은... '밸런스밀 저당 도시락'은 CJ제일제당이 지난 9월 29일 선보인 신제품이야. 지난해 브랜드 리뉴얼 이후 프로틴... ",
+      "search_keyword": "소스 신제품",
+      "category": "product",
+      "keywords": [
+        "밸런스밀 저당 도시락",
+        "CJ제일제당",
+        "커리 소스",
+        "닭가슴살",
+        "저당",
+        "프로틴"
+      ],
+      "summary": "CJ제일제당이 선보인 '밸런스밀 저당 도시락'은 저당 트렌드를 반영한 제품이다. 순한 커리 소스와 촉촉하게 조리된 닭가슴살을 사용하여 퍽퍽함을 개선하고 맛과 건강을 동시에 챙긴 것이 특징이다.",
+      "relevance_score": 7,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "닭고기",
+        "닭가슴살",
+        "커리 소스"
+      ],
+      "actionable_insight": "저당 트렌드 속에서 닭가슴살의 퍽퍽함을 잡기 위한 소스 배합 및 수분 유지 가공 기술(연육·조리 공정)에 대한 벤치마킹이 필요합니다."
+    }
+  ],
+  "articles": [
+    {
+      "id": "89eecd53ca1f",
+      "title": "경기도농수산진흥원, 2026 농산물 업사이클링 성과 '푸짐'",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2033111",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T12:34:00+09:00",
+      "content": "이를 통해 △감자 부산물을 활용한 자연분해 위생장갑 △규격 외 포도·배를 활용한 발포정 음료 △쌀겨를 활용한 천연 클레이 △버섯 균사체를 활용한 대체커피 △규격 외 양파·무 등을 활용한 액상형 천연 조미료 등... ",
+      "search_keyword": "천연 조미료",
+      "category": "ingredient",
+      "keywords": [
+        "농산물 업사이클링",
+        "규격 외 농산물",
+        "액상형 천연 조미료",
+        "부산물 활용",
+        "친환경 R&D"
+      ],
+      "summary": "경기도농수산진흥원이 추진한 2026년 농산물 업사이클링 사업을 통해 규격 외 양파와 무 등을 활용한 액상형 천연 조미료 등 다양한 부산물 활용 제품이 개발되었습니다. 이는 버려지는 농산 부산물을 고부가가치 식품 원료로 전환하는 친환경 R&D 트렌드를 보여줍니다. 소스·양념류 분야에서 지속가능성과 원가 절감을 동시에 잡을 수 있는 천연 조미 소재 개발 가능성을 시사합니다.",
+      "relevance_score": 8,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "양파",
+        "무"
+      ],
+      "actionable_insight": "규격 외 농산물을 활용한 액상형 천연 조미료 제조 공정 및 부산물 업사이클링 소재화 연구를 적극 검토해야 합니다."
+    },
+    {
+      "id": "ea40d762b4f1",
+      "title": "잉글랜드 자연 회복 사업, 주민 참여가 바꾼 것 따져본다",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=425538",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T12:08:00+09:00",
+      "content": "◆ 복원할 곳을 고르는 과정과 결과를 평가하는 일 잉글랜드 환경식품농촌부 안내에 따르면 잉글랜드 전역은... 자연잉글랜드가 살펴볼 주민 참여 사업의 세 가지 결과. (그래픽=비건뉴스, 자료=자연잉글랜드)",
+      "search_keyword": "비건 식품",
+      "category": "regulation",
+      "keywords": [
+        "자연회복",
+        "주민참여",
+        "환경부문",
+        "ESG경영",
+        "원료수급"
+      ],
+      "summary": "잉글랜드의 자연 회복 사업과 주민 참여 결과에 대한 평가를 다룬 기사입니다. 소스 및 양념류 R&D 관점에서는 직접적인 원료 수급이나 제조 기술과의 연관성은 낮습니다. 다만, 향후 농수산물 원료 조달 시 환경 및 지역사회 참여(ESG) 요건이 강화될 가능성을 시사합니다.",
+      "relevance_score": 1,
+      "trend_signal": "stable",
+      "key_ingredients": [],
+      "actionable_insight": "향후 친환경 및 지속가능성 인증(ESG) 원료 소싱 기준 변화에 대비하여 공급망 모니터링을 유지할 필요가 있습니다."
+    },
+    {
+      "id": "fa72a24d6eb9",
+      "title": "日 금리 31년 만 최고에도 증시 견조…NISA·기업 개혁이 상승 동력",
+      "url": "https://n.news.naver.com/mnews/article/123/0002396545?sid=101",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T11:05:00+09:00",
+      "content": "대표 관심 종목으로는 보안 소프트웨어 기업 트렌드마이크로, IT서비스 기업 노무라종합연구소, 제약사 다케다약품공업 등을 제시했다. 일본 주식시장에 투자하는 대표 ETF로는 EWJ를 꼽았으며, 세부 업종별로는 식품... ",
+      "search_keyword": "식품 트렌드",
+      "category": "market",
+      "keywords": [
+        "일본증시",
+        "식품업종",
+        "투자동향"
+      ],
+      "summary": "일본 증시가 31년 만의 금리 인상에도 불구하고 견조한 흐름을 보이는 가운데, 세부 업종별로 식품 시장의 동향이 주목받고 있습니다. 거시경제 변화에 따른 일본 식품 시장의 투자 및 소비 환경 변화를 모니터링할 필요가 있습니다.",
+      "relevance_score": 3,
+      "trend_signal": "stable",
+      "key_ingredients": [],
+      "actionable_insight": "일본 식품 시장의 거시경제적 변동성과 세부 업종별 투자 흐름을 지속적으로 모니터링해야 합니다."
+    },
+    {
+      "id": "d8bdfddfc672",
+      "title": "[라벨 읽는 법] 고카페인 음료 두 병, 카페인 양은 어디서 비교할까",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=425490",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T10:46:00+09:00",
+      "content": "식품 등의 표시·광고에 관한 법률 시행규칙은 카페인이 1mL당 0.15mg 이상 들어 있는 액체 식품에 고카페인... 먼저 살펴보는 편이 정확하다. 같은 카페인 농도의 음료 두 병을 비교한 가상 라벨 예시. (그래픽=비건뉴스)",
+      "search_keyword": "비건 식품",
+      "category": "regulation",
+      "keywords": [
+        "고카페인",
+        "식품등의표시광고법",
+        "라벨링",
+        "카페인함량"
+      ],
+      "summary": "식품 등의 표시·광고에 관한 법률 시행규칙에 따라 고카페인 음료의 기준과 표시 방법이 규정되어 있다. 소스 및 양념류 R&D 시에도 향후 기능성 원료나 카페인 함유 원료(예: 커피, 차 추출물 등)를 사용할 경우 관련 표시 기준을 철저히 준수해야 한다.",
+      "relevance_score": 3,
+      "trend_signal": "stable",
+      "key_ingredients": [
+        "카페인"
+      ],
+      "actionable_insight": "카페인 등 특정 성분을 함유한 소스·양념류 개발 시 관련 표시 기준 및 규제 동향을 모니터링해야 합니다."
+    },
+    {
+      "id": "56729e46eca0",
+      "title": "명품백 대신 아기띠?…590만원짜리 아기띠 뭐길래 [이혜리의 맘대로 산...",
+      "url": "https://n.news.naver.com/mnews/article/243/0000107369?sid=101",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T09:01:00+09:00",
+      "content": "‘이혜리의 맘대로 산다’는 직접 써본 육아용품을 살펴보고 부모들의 지갑을 움직이는 새로운 제품과 소비 트렌드를 소개합니다. 육아용품을 넘어 유통·패션·식품·콘텐츠 등 아이를 둘러싼 시장과 기업들의 이야기도... ",
+      "search_keyword": "식품 트렌드",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "5340f3b52663",
+      "title": "“사 먹는 것보다 맛있다” 동지팥죽 끓일 때 ‘쓴 맛’ 없애는 비결",
+      "url": "https://n.news.naver.com/mnews/article/346/0000120621?sid=103",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T09:01:00+09:00",
+      "content": "식물성 단백질은 물론 식이섬유가 풍부해 섭취 후 포만감이 오래간다. 일부 식이섬유가 장내 유익균의 먹이로 작용해 건강한 장 환경을 조성하는 데도 도움이 된다. 체내 나트륨 배출을 촉진하는 칼륨도 풍부하다. 부기를... ",
+      "search_keyword": "식물성 단백질",
+      "category": "ingredient",
+      "keywords": [
+        "동지팥죽",
+        "쓴맛 제거",
+        "식이섬유",
+        "나트륨 배출"
+      ],
+      "summary": "동지팥죽은 식물성 단백질과 식이섬유, 칼륨이 풍부하여 건강식으로 주목받고 있다. 조리 시 쓴맛을 없애는 비결이 핵심이며, 전통 장류 및 팥 기반 소스 개발 시 향미 개선 공정에 활용될 수 있다.",
+      "relevance_score": 4,
+      "trend_signal": "stable",
+      "key_ingredients": [
+        "팥",
+        "식이섬유",
+        "칼륨"
+      ],
+      "actionable_insight": "팥 기반 소스 및 죽 제품 개발 시, 원물 특유의 쓴맛을 제어하는 마스킹 기술과 향미 개선 공정 연구가 필요합니다."
+    },
+    {
+      "id": "8a679ff80804",
+      "title": "[유통가 패트롤] 집으로 들어온 연말 외식...홈파티 수요 공략",
+      "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148592",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T09:00:00+09:00",
+      "content": "GS25는 연말을 맞아 에드워드 리 셰프와 협업한 신제품 2종도 선보였다. 바비큐 치킨 스테이크를 중심으로 다양한 반찬을 담은 도시락과 자메이카 소스를 입힌 통닭다리와 크림파스타를 조합한 상품이다. 전문 셰프의... ",
+      "search_keyword": "소스 신제품",
+      "category": "product",
+      "keywords": [
+        "에드워드 리 셰프",
+        "자메이카 소스",
+        "홈파티"
+      ],
+      "summary": "GS25가 연말 홈파티 수요를 겨냥해 스타 셰프인 에드워드 리와 협업한 신제품을 출시했다. 특히 자메이카 소스를 활용한 통닭다리와 크림파스타 조합으로 이국적인 풍미의 외식 메뉴를 가정간편식(HMR)으로 구현한 것이 특징이다.",
+      "relevance_score": 7,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "자메이카 소스",
+        "크림파스타 소스"
+      ],
+      "actionable_insight": "스타 셰프 협업을 통해 이국적이고 대중적인 소스(자메이카 풍 등)를 접목한 연말 홈파티용 간편식 개발을 검토해야 합니다."
+    },
+    {
+      "id": "879e22ff4495",
+      "title": "3배 커진 오예스에 전복 넣은 햄버거까지…연말 먹거리 경쟁",
+      "url": "https://n.news.naver.com/mnews/article/022/0004184241?sid=101",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T08:51:00+09:00",
+      "content": "실제 신제품으로 나왔다. 햄버거에는 전복과 랍스터가 들어갔고, 구수한 보리차는 탄산음료로 변신했다.... 전복과 전복 내장으로 만든 소스를 넣은 ‘게우 버거’, 랍스터와 새우에 직화로 구운 와퍼 패티를 곁들인... ",
+      "search_keyword": "소스 신제품",
+      "category": "product",
+      "keywords": [
+        "전복내장소스",
+        "이색컬래버레이션",
+        "프리미엄햄버거"
+      ],
+      "summary": "연말 시즌을 맞아 프리미엄 식재료인 전복과 랍스터를 활용한 이색 신제품이 출시되었습니다. 특히 전복 내장을 활용한 소스 등 대중성과 고급화를 동시에 잡는 소스 개발 경향이 두드러지고 있습니다.",
+      "relevance_score": 7,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "전복",
+        "전복내장",
+        "랍스터"
+      ],
+      "actionable_insight": "해산물 내장류(게우 등)의 특유의 풍미를 살린 차별화된 프리미엄 소스 및 이색 원료 조합 개발에 주목해야 합니다."
+    },
+    {
+      "id": "012b03b3a1ca",
+      "title": "한겨울에 웬 아이스크림?…1만원대 성탄 케이크 벌써 완판",
+      "url": "https://n.news.naver.com/mnews/article/022/0004184237?sid=101",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T08:32:00+09:00",
+      "content": "해태제과의 젤라토 브랜드 빨라쪼는 올해 신제품과 20년간 성탄절마다 선보인 제품을 함께 내놨다. 신제품... 치즈케이크 맛 아이스크림에 딸기 소스와 쿠키 조각을 넣은 제품이다. 사전 예약은 끝났지만 이달 31일까지... ",
+      "search_keyword": "소스 신제품",
+      "category": "product",
+      "keywords": [
+        "아이스크림 케이크",
+        "치즈케이크 맛",
+        "딸기 소스",
+        "쿠키 조각"
+      ],
+      "summary": "해태제과 빨라쪼가 겨울 시즌을 맞아 치즈케이크 맛 아이스크림에 딸기 소스와 쿠키 조각을 조합한 성탄 케이크 신제품을 선보였다. 베이스 아이스크림에 토핑용 소스와 쿠키를 가미하여 식감과 맛의 대비를 강조한 것이 특징이다.",
+      "relevance_score": 6,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "치즈케이크",
+        "딸기 소스",
+        "쿠키"
+      ],
+      "actionable_insight": "디저트 및 냉동식품에서 풍미를 극대화하기 위한 '치즈케이크+과일 소스+크런치 식감'의 복합 제형 조합을 벤치마킹할 필요가 있습니다."
+    },
+    {
+      "id": "50f571417e3a",
+      "title": "밥에 비비고 김과 '찰떡궁합'…美 홀린 '고추참치'[K홀릭]",
+      "url": "https://n.news.naver.com/mnews/article/277/0005858554?sid=104",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T08:30:00+09:00",
+      "content": "그런가 하면 고추참치 등 양념 참치캔이 포함된 '기타' 참치캔의 대미 수출도 큰 폭으로 증가했다.... 업체는 &quot;틱톡에서 확산한 참치와 밥 트렌드에는 Z세대와 단백질 섭취를 중시하는 소비자, 새로운 요리에 도전하는... ",
+      "search_keyword": "양념 트렌드",
+      "category": "consumer",
+      "keywords": [
+        "고추참치",
+        "양념참치캔",
+        "Z세대",
+        "단백질",
+        "미국수출"
+      ],
+      "summary": "미국 시장에서 Z세대를 중심으로 틱톡을 통해 고추참치와 밥을 함께 즐기는 트렌드가 확산되면서 양념 참치캔의 대미 수출이 급증하고 있습니다. 고단백 건강 트렌드와 맞물려 소스·양념류가 가미된 HMR 제품의 현지화 가능성을 보여줍니다.",
+      "relevance_score": 8,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "참치",
+        "고추소스",
+        "양념"
+      ],
+      "actionable_insight": "글로벌 Z세대의 숏폼 플랫폼 트렌드를 겨냥한 매운맛 소스 기반의 고단백 간편 조리용 양념 캔 제품 개발을 검토해야 합니다."
+    },
+    {
+      "id": "0a585489a917",
+      "title": "과일 깎는 것도 귀찮아 매장에 맡긴다…장 보러 백화점 가는 2030 [지금사...",
+      "url": "https://n.news.naver.com/mnews/article/277/0005858555?sid=101",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T08:30:00+09:00",
+      "content": "〈지금 사는 방식〉은 일상 속 '잘 팔리는 것들'을 통해 오늘의 소비 트렌드를 읽어내는 연재입니다. 어떤... 명품과 패션에 머물던 2030세대의 발길이 식품관으로 확장하면서 젊은 층의 씀씀이가 눈에 띄게 커진 것이다.... ",
+      "search_keyword": "식품 트렌드",
+      "category": "consumer",
+      "keywords": [
+        "2030세대",
+        "백화점 식품관",
+        "소비 트렌드",
+        "간편성"
+      ],
+      "summary": "2030세대의 백화점 식품관 유입이 증가하며 프리미엄 및 간편 소비 성향이 뚜렷해지고 있습니다. 소스·양념류 R&D 관점에서는 젊은 층의 눈높이에 맞춘 고급화된 원료와 조리의 번거로움을 줄여주는 HMR 연계형 소스 개발이 요구됩니다.",
+      "relevance_score": 5,
+      "trend_signal": "rising",
+      "key_ingredients": [],
+      "actionable_insight": "젊은 층의 프리미엄 식품관 유입 트렌드에 발맞추어, 간편하면서도 외식 전문점 수준의 맛을 구현할 수 있는 고부가가치 소스 제품 개발을 검토해야 합니다."
+    },
+    {
+      "id": "6632c1e07d87",
+      "title": "&quot;혈당 낮추고 고단백&quot;…5060세대 푹 빠진 '제로 요거트' 폭풍성장",
+      "url": "https://n.news.naver.com/mnews/article/277/0005858552?sid=101",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T08:21:00+09:00",
+      "content": "'헬시플레저(Healthy Pleasure)'와 '저속노화' 트렌드로 인해 가볍게 식사하려는 수요가 늘면서 고단백·저당의... 업계 관계자는 &quot;기존 유업계 뿐만 아니라 건강기능식품 업체 등도 발효유 시장에 진출하고 있다&quot;며... ",
+      "search_keyword": "식품 트렌드",
+      "category": "consumer",
+      "keywords": [
+        "헬시플레저",
+        "저당",
+        "고단백",
+        "발효유",
+        "제로 요거트"
+      ],
+      "summary": "헬시플레저와 저속노화 트렌드로 인해 5060세대를 중심으로 고단백·저당 발효유 시장이 폭풍 성장하고 있다. 유업계뿐만 아니라 건강기능식품 업체까지 시장에 진입하며 저당·기능성 원료 활용 수요가 급증하는 추세다. 소스 및 양념류 R&D에서도 이러한 건강 지향적 트렌드를 접목한 저당·고단백 소스 개발에 시사점을 준다.",
+      "relevance_score": 7,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "단백질",
+        "당류 저감 소재"
+      ],
+      "actionable_insight": "저당 및 고단백 콘셉트를 소스·양념류에 적용하여 건강 지향적 소비자층을 타겟팅한 제품 개발을 검토해야 합니다."
+    },
+    {
+      "id": "4618488b3a51",
+      "title": "후무스 샌드위치에 타코 호빵까지…식탁으로 들어온 세계의 맛",
+      "url": "https://n.news.naver.com/mnews/article/119/0003168253?sid=101",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T08:15:00+09:00",
+      "content": "식품·외식업계가 익숙한 메뉴에 세계 각국의 맛을 더하고 있다. 샌드위치에 중동식 후무스를 바르고, 겨울 간식인 호빵에 멕시코식 살사 소스를 넣는 식이다. 배달의민족 ‘2025 외식업트렌드 Vol.2’에 따르면 타코 판매... ",
+      "search_keyword": "식품 트렌드",
+      "category": "product",
+      "keywords": [
+        "후무스",
+        "타코 호빵",
+        "살사 소스",
+        "세계의 맛",
+        "융합 소스"
+      ],
+      "summary": "식품·외식업계가 전통적인 메뉴에 중동식 후무스나 멕시코식 살사 소스 등 이국적인 세계 요리의 소스를 접목한 제품을 잇달아 선보이고 있다. 익숙한 제형에 새로운 향미를 더해 소비자 호기심을 자극하는 트렌드가 확산 중이다. 소스 R&D 관점에서 이국적 시즈닝과 전통 베이스의 결합이 핵심 차별화 요소로 작용하고 있다.",
+      "relevance_score": 9,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "후무스",
+        "살사 소스"
+      ],
+      "actionable_insight": "전통 간식 및 대중적 베이스 제품에 중동·남미 등 이국적인 소스를 접목하여 새로운 풍미를 창출하는 R&D 전략이 필요합니다."
+    },
+    {
+      "id": "195ae6bf41c7",
+      "title": "유럽 일회용 플라스틱 컵 1인당 96개, 용기 소비 감소세 뚜렷하지 않아",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=425396",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T08:02:00+09:00",
+      "content": "수거뿐 아니라 사용을 줄이고 다회용 선택지를 넓히는 데에도 정책의 초점을 맞출 필요가 있다고 제안했다. 유럽환경청이 집계한 2023년 일회용 플라스틱 컵·식품 용기 사용량과 음료병 분리 수거율. (그래픽=비건뉴스)",
+      "search_keyword": "비건 식품",
+      "category": "regulation",
+      "keywords": [
+        "일회용 플라스틱",
+        "다회용기",
+        "유럽환경청",
+        "친환경 포장재",
+        "소스 용기"
+      ],
+      "summary": "유럽 내 일회용 플라스틱 컵과 식품 용기 소비가 여전히 높은 수준을 유지하며 감소세가 뚜렷하지 않은 상태다. 이에 따라 향후 수거뿐만 아니라 사용 자체를 줄이고 다회용 선택지를 확대하는 강력한 규제와 정책 도입이 예상된다. 소스·양념류 R&D 및 마케팅 관점에서도 친환경 패키징 전환과 리필 용이성을 고려한 제형 개발이 요구된다.",
+      "relevance_score": 6,
+      "trend_signal": "rising",
+      "key_ingredients": [],
+      "actionable_insight": "강화되는 친환경 규제에 선제 대응하여 소스·양념 제품의 친환경 패키징(다회용기 호환, 생분해성 용기 등) 적용성을 검토해야 합니다."
+    },
+    {
+      "id": "fb2f6eecec89",
+      "title": "[주말에 뭐먹지] &quot;닭가슴살이 이렇게 두툼하다고?&quot;...맛까지 챙긴 CJ '밸...",
+      "url": "https://www.techm.kr/news/articleView.html?idxno=158515",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T08:00:00+09:00",
+      "content": "순한 커리 소스에 닭고기가 큼직하게 들어 있고, 닭가슴살이 퍽퍽한 느낌 없이 촉촉해서 장조림 같은... '밸런스밀 저당 도시락'은 CJ제일제당이 지난 9월 29일 선보인 신제품이야. 지난해 브랜드 리뉴얼 이후 프로틴... ",
+      "search_keyword": "소스 신제품",
+      "category": "product",
+      "keywords": [
+        "밸런스밀 저당 도시락",
+        "CJ제일제당",
+        "커리 소스",
+        "닭가슴살",
+        "저당",
+        "프로틴"
+      ],
+      "summary": "CJ제일제당이 선보인 '밸런스밀 저당 도시락'은 저당 트렌드를 반영한 제품이다. 순한 커리 소스와 촉촉하게 조리된 닭가슴살을 사용하여 퍽퍽함을 개선하고 맛과 건강을 동시에 챙긴 것이 특징이다.",
+      "relevance_score": 7,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "닭고기",
+        "닭가슴살",
+        "커리 소스"
+      ],
+      "actionable_insight": "저당 트렌드 속에서 닭가슴살의 퍽퍽함을 잡기 위한 소스 배합 및 수분 유지 가공 기술(연육·조리 공정)에 대한 벤치마킹이 필요합니다."
+    },
+    {
+      "id": "c7018b1f149e",
+      "title": "맛집의 레시피가 집으로, 온라인의 취향이 오프라인으로…‘컬리푸드페...",
+      "url": "https://www.venturesquare.net/1138612/",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T08:00:00+09:00",
+      "content": "그로서리 구역에서는 프리미엄 오일과 소스, 파스타 등 집밥의 완성도를 높이는 식재료를, 신선·샐러드와... 대형 식품기업에는 신제품과 브랜드를 소비자에게 직접 알릴 수 있는 기회인 동시에 중소 식품 브랜드와 로컬... ",
+      "search_keyword": "소스 신제품",
+      "category": "market",
+      "keywords": [
+        "프리미엄 소스",
+        "집밥 식재료",
+        "컬리푸드페스타",
+        "로컬 브랜드",
+        "HMR"
+      ],
+      "summary": "오프라인으로 확장된 온라인 미식 트렌드 속에서 프리미엄 소스와 식재료의 수요가 증가하고 있습니다. 대형 및 중소 식품 브랜드 모두 소비자 접점을 확대하며 차별화된 맛의 구현이 중요해지고 있습니다.",
+      "relevance_score": 8,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "프리미엄 오일",
+        "소스",
+        "파스타"
+      ],
+      "actionable_insight": "소비자의 미식 수준 향상에 발맞춰 집밥의 완성도를 높일 수 있는 고부가가치 프리미엄 소스 및 로컬 맛집 레시피 기반의 제품 개발을 강화해야 합니다."
+    },
+    {
+      "id": "98c7aad848e5",
+      "title": "외식 한 끼 값에 스테이크·피자·디저트까지…크리스마스 홈파티 뜬다...",
+      "url": "https://n.news.naver.com/mnews/article/008/0005457587?sid=101",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T08:00:00+09:00",
+      "content": "집에서도 레스토랑 못지않은 근사한 식탁을 차릴 수 있도록 인기 가정간편식(HMR)을 한데 모았다. 대표 상품은... 면과 소스의 조합에 따라 다양한 스타일의 홈파스타를 즐길 수 있도록 선택의 폭을 넓혔다. 파스타는 외식... ",
+      "search_keyword": "HMR 소스",
+      "category": "product",
+      "keywords": [
+        "가정간편식",
+        "홈파스타",
+        "소스",
+        "홈파티"
+      ],
+      "summary": "외식 물가 상승으로 집에서 레스토랑 수준의 요리를 즐기는 크리스마스 홈파티 트렌드가 확산하고 있습니다. 특히 면과 소스의 조합을 달리해 다양한 스타일을 연출할 수 있는 홈파스타 제품군이 주목받고 있습니다. R&D 관점에서는 소비자가 집에서도 간편하게 전문점의 맛을 구현할 수 있도록 차별화된 풍미의 소스 개발이 중요해지고 있습니다.",
+      "relevance_score": 8,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "파스타 소스",
+        "면"
+      ],
+      "actionable_insight": "간편하면서도 외식 전문점의 깊은 풍미를 낼 수 있는 원소스 멀티유즈형 파스타 소스 개발에 집중해야 합니다."
+    },
+    {
+      "id": "43a57a65c36a",
+      "title": "H 마트 새크라멘토점 그랜드 오픈",
+      "url": "https://www.koreatimes.com/article/11636034?utm_source=naver",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T07:20:00+09:00",
+      "content": "매장 내부에는 신선하고 품질 좋은 아시아 식재료를 비롯해 신선 해산물과 육류, 즉석식품, 김치, 각종 반찬... 샤핑 트렌드를 선도해왔다. 이러한 경험을 바탕으로 새롭게 오픈하는 새크라멘토점 역시 지역 사회와 함께... ",
+      "search_keyword": "식품 트렌드",
+      "category": "market",
+      "keywords": [
+        "H마트",
+        "새크라멘토점",
+        "아시아 식재료",
+        "즉석식품",
+        "유통망"
+      ],
+      "summary": "미국 새크라멘토에 H마트가 새롭게 오픈하며 아시아 식재료와 즉석식품 중심의 유통 거점이 확대되었습니다. 이는 K-푸드 및 아시안 소스·양념류의 미국 현지 소비자와의 접점을 넓히는 중요한 시장 신호입니다.",
+      "relevance_score": 6,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "김치",
+        "아시아 식재료"
+      ],
+      "actionable_insight": "북미 대형 아시안 마트의 확장세에 맞춰 현지 소비자의 입맛을 반영한 즉석조리용 소스 및 반찬류 소스 제품의 입점 전략을 강화해야 합니다."
+    },
+    {
+      "id": "a3e45b46a899",
+      "title": "식물성 음료 라테, 분말 속 우유 성분도 확인",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=425368",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T07:06:00+09:00",
+      "content": "쓰인 식품도 표시 대상으로 둔다. 다만 알레르기 표시는 정해진 유발물질을 확인하기 위한 정보이므로, 표시만으로 제품 전체의 비건 여부를 판단하기는 어렵다. 카페에서는 메뉴판이나 앱의 알레르기 정보를 살핀 뒤, 음료... ",
+      "search_keyword": "비건 식품",
+      "category": "regulation",
+      "keywords": [
+        "식물성 음료",
+        "알레르기 표시",
+        "비건",
+        "우유 성분",
+        "식품 표시 기준"
+      ],
+      "summary": "식물성 음료 및 라테 제품의 알레르기 유발물질 표시 제도를 다룬 기사이다. 알레르기 표시는 특정 유발물질 확인을 위한 정보이므로, 표시 여부만으로는 제품 전체의 비건 적합성을 판단하기 어렵다. 소스 및 양념류 R&D 시 식물성(비건) 컨셉 제품의 경우, 원재료뿐만 아니라 미량 혼입되는 알레르기 성분 및 부원료의 정확한 소스류 정보 공개와 투명한 표기가 중요하다.",
+      "relevance_score": 6,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "우유 성분",
+        "식물성 원료"
+      ],
+      "actionable_insight": "비건 컨셉의 소스·양념류 개발 시, 주원료 외에 알레르기 유발물질 및 숨은 유제품 성분까지 철저히 관리하고 명확히 표시하여 소비자 신뢰를 확보해야 합니다."
+    },
+    {
+      "id": "a60d3de2b704",
+      "title": "크리스마스 홈파티도 내 취향대로⋯식품업계, ‘DIY 먹거리’ 공략",
+      "url": "https://www.etoday.co.kr/news/view/2662497",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T07:02:00+09:00",
+      "content": "소비 트렌드가 확산하고 있다. 식품업계는 면과 소스를 자유롭게 조합하는 파스타부터 인기 과자로 직접 만드는 크리스마스 디저트까지 조리 편의성과 만드는 재미를 더한 제품으로 연말 특수 잡기에 나섰다. 18일... ",
+      "search_keyword": "식품 트렌드",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "122ce150a10c",
+      "title": "&quot;겨울엔 스테이크지“ 피자·샌드위치로 맛보는 스테이크 신메뉴 '풍성...",
+      "url": "https://n.news.naver.com/mnews/article/003/0014393591?sid=103",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T07:00:00+09:00",
+      "content": "토마토 라구 소스와 화이트 라구 소스로 감칠맛과 부드러움을 살리고 페퍼 스테이크 토핑을 가득 얹었다.... 메뉴를 찾는 고객을 위한 신제품 출시가 이어지고 있다&quot;면서 &quot;다양한 스테이크 메뉴를 즐기길 바란다&quot;고 말했다.",
+      "search_keyword": "소스 신제품",
+      "category": "product",
+      "keywords": [
+        "스테이크 신메뉴",
+        "토마토 라구 소스",
+        "화이트 라구 소스",
+        "페퍼 스테이크",
+        "피자·샌드위치"
+      ],
+      "summary": "겨울 시즌을 맞아 스테이크를 활용한 피자와 샌드위치 신제품 출시가 활발하다. 특히 감칠맛을 더하는 토마토 라구 소스와 부드러운 화이트 라구 소스가 페퍼 스테이크 토핑과 어우러져 육류 메뉴의 풍미를 극대화하고 있다.",
+      "relevance_score": 8,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "토마토 라구 소스",
+        "화이트 라구 소스",
+        "페퍼 스테이크"
+      ],
+      "actionable_insight": "겨울철 육류 및 스테이크 메뉴와 조화가 좋은 라구 소스 기반의 복합 감칠맛 소스 개발을 검토해야 합니다."
+    },
+    {
+      "id": "49c164066ca2",
+      "title": "[오늘의 신상] 하이트진로음료·사조대림·모나리자·오뚜기, 식이섬유...",
+      "url": "http://www.kdfnews.com/news/articleView.html?idxno=192503",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T07:00:00+09:00",
+      "content": "식이섬유를 함유한 곡물차부터 개별 포장 조미료, 소형 미용티슈, 글루텐프리 즉석식품까지 제품군을... 최근 일상에서 식이섬유 섭취를 늘리는 건강관리 트렌드인 '파이버맥싱(Fibermaxxing)'을 반영한 제품이다.... ",
+      "search_keyword": "식품 트렌드",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "8f1de8151b8c",
+      "title": "한겨울에도 아이스크림 케이크 인기…1만원대 제품 조기 완판",
+      "url": "https://n.news.naver.com/mnews/article/001/0016508563?sid=101",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T06:30:00+09:00",
+      "content": "크리스마스 맞아 가격·식감 차별화…스타벅스 신제품도 판매 상위권 크리스마스를 앞둔 한겨울에도... 이 제품은 치즈케이크 아이스크림에 딸기 소스와 쿠키 조각을 더한 것으로 이달 31일까지 스타벅스 앱에서... ",
+      "search_keyword": "소스 신제품",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "81b75475c231",
+      "title": "4대 그룹 총수 빠지는 CES…국내외 CEO 누가 뛰나",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003628",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T06:00:00+09:00",
+      "content": "이들은 신제품 공개뿐 아니라 글로벌 고객사 확보와 신규 투자처 발굴에 집중할 것으로 보인다.... 황 CEO는 오픈소스 AI 모델과 피지컬 AI 적용 사례를 소개할 계획이다. 황 CEO는 미국의 대중국 수출 통제에 대응하기... ",
+      "search_keyword": "소스 신제품",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "a75a95d14475",
+      "title": "식물성 음료 기름방울이 위로 모이는 원리",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=425309",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T05:14:00+09:00",
+      "content": "밀도 차이와 입자 크기가 만드는 크리밍 현상 식물성 음료에 보이는 기름방울은 물에 녹지 않는 기름이... 식품 제조 과정에서는 균질화로 기름방울을 잘게 나누고, 유화제나 단백질이 방울 주변에 자리 잡도록 해 서로... ",
+      "search_keyword": "식물성 단백질",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "7066860d0b5b",
+      "title": "버거킹, 성수서 승부수…전복·랍스터 버거에 디저트까지 영역 확장",
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065550791158339",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T03:22:00+09:00",
+      "content": "이번 신제품은 시그니처 버거 3종과 디저트 버거 2종, 음료 1종으로 구성됐다. ▲ [사진=버거킹] 시그니처... 게우버거는 전복과 직화 소고기 패티에 전복 내장을 활용한 게우 소스를 더한 메뉴다. 서프 앤 터프... ",
+      "search_keyword": "소스 신제품",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "cc78fbc9213c",
+      "title": "노스텍사스대 비건 식당은 왜 상추를 컨테이너에서 키우나",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=425220",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T02:20:00+09:00",
+      "content": "이곳의 상추가 컨테이너에서 자라는 이유는 비건 메뉴 자체 때문이라기보다, 연중 재배한 채소를 캠퍼스 식당에 가까이서 공급하고 식품 운송을 줄이려는 대학의 운영 방식과 맞닿아 있다.",
+      "search_keyword": "비건 식품",
+      "category": "ingredient",
+      "keywords": [
+        "컨테이너팜",
+        "로컬푸드",
+        "푸드테크",
+        "연중재배",
+        "친환경채소"
+      ],
+      "summary": "노스텍사스대학교는 푸드 페어링의 기본이 되는 채소를 캠퍼스 내 컨테이너 농장에서 연중 재배하여 공급하고 있습니다. 이는 푸드 마일 최소화와 신선도 유지를 통한 지속 가능한 식자재 조달 방식을 보여줍니다.",
+      "relevance_score": 6,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "상추",
+        "채소류"
+      ],
+      "actionable_insight": "소스 및 샐러드 드레싱 R&D 시, 스마트팜 등 로컬 컨테이너 재배 원료를 활용한 '초신선·친환경' 소스 컨셉트 개발을 검토할 필요가 있습니다."
+    },
+    {
+      "id": "3e985a5837ac",
+      "title": "이디야커피, 떡·호떡으로 디저트 시장 공략…익숙함에 차별화 입혔다",
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065546659440245",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T02:14:00+09:00",
+      "content": "글로벌 소스 브랜드 하인즈와 협업한 제품으로, 전통 설기에 피자와 콘치즈 맛을 결합한 것이 특징이다. 특히... SNS와 숏폼 콘텐츠, 디저트 전문점의 인기 메뉴를 분석해 신제품 기획에 활용하고 있다. 맛과 식감뿐 아니라... ",
+      "search_keyword": "소스 신제품",
+      "category": "product",
+      "keywords": [
+        "하인즈",
+        "소스 협업",
+        "피자맛",
+        "콘치즈맛",
+        "디저트 R&D"
+      ],
+      "summary": "이디야커피가 글로벌 소스 브랜드 하인즈와의 협업을 통해 전통 떡 디저트에 피자와 콘치즈 맛을 접목한 신제품을 선보였다. SNS와 디저트 전문점의 인기 메뉴 분석을 기반으로 익숙한 전통 식재료에 대중적인 소스 풍미를 더해 차별화된 맛과 식감을 구현한 것이 특징이다.",
+      "relevance_score": 8,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "설기",
+        "하인즈 소스",
+        "피자 토핑",
+        "콘치즈"
+      ],
+      "actionable_insight": "전통 K-디저트의 글로벌 경쟁력 확보를 위해 이종 브랜드 간 소스 협업을 통한 퓨전 풍미 설계와 대중적 맛의 결합 전략이 요구됩니다."
+    },
+    {
+      "id": "9c4ac31ca9c7",
+      "title": "&quot;성분 차별화에서 길 찾는다&quot;... 고효능 화장품 전성시대 [최기자의 화장...",
+      "url": "https://www.meconomynews.com/news/articleView.html?idxno=205065",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T02:06:00+09:00",
+      "content": "먼저 이희앤코의 하이엔드 더마 코스메틱 브랜드 엑소머는 장수·노화 연구에서 주목받고 있는 단백질... '아로마틱 바디로션'은 아르간커넬오일과 호호바씨오일, 해바라기씨오일 등 식물성 오일을 함유해 건조한... ",
+      "search_keyword": "식물성 단백질",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "90f408b57d97",
+      "title": "국물용 조미료의 효모추출물, 제빵 효모와 다른 점",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=425203",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T01:48:00+09:00",
+      "content": "당을 발효하면서 이산화탄소를 만든다. 제빵 효모업체 레드스타(Red Star)는 이 기체가 반죽 안에 갇혀 반죽을 부풀린다고 설명한다. 효모추출물의 주된 역할은 국물이나 소스, 조미료의 풍미를 보강하는 것이다. 미국... ",
+      "search_keyword": "발효 소스",
+      "category": "ingredient",
+      "keywords": [
+        "효모추출물",
+        "조미료",
+        "풍미보강",
+        "제빵효모"
+      ],
+      "summary": "국물용 조미료에 사용되는 효모추출물은 제빵용 효모와 달리 발효가 아닌 소스 및 조미료의 풍미를 보강하는 목적으로 활용됩니다. 소스·양념류 R&D에서 천연 감칠맛을 부여하고 맛의 깊이를 더하는 핵심 원료로서의 특성을 이해하는 것이 중요합니다.",
+      "relevance_score": 7,
+      "trend_signal": "stable",
+      "key_ingredients": [
+        "효모추출물"
+      ],
+      "actionable_insight": "천연 감칠맛 증강을 위한 효모추출물 적용 시 제빵용과의 차별성을 인지하고 소스·국물류의 풍미 보강 원료로 적극 활용해야 합니다."
+    },
+    {
+      "id": "14acf8a0dae9",
+      "title": "영국 비건 상표 검색, 품목명으로 제품 찾기",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=425175",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-19T00:52:00+09:00",
+      "content": "비건협회는 검색 페이지에서 전 세계 등록 제품 7만 개 이상을 찾을 수 있다고 밝히고 있다. 식품·음료뿐 아니라 의류, 생활용품 등 여러 종류가 등록 대상에 포함된다. 검색 결과는 해당 제품이 비건협회의 Vegan... ",
+      "search_keyword": "비건 식품",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "a992291fd888",
+      "title": "벤처기업협회, 벤처천억기업 콜로세움 등 혁신기업 4개사 합류…임원사...",
+      "url": "https://www.venturesquare.net/1138574/",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T23:37:00+09:00",
+      "content": "K뷰티·제조 AI·양자내성암호까지…산업별 혁신 경험을 벤처 생태계로 팜스킨(대표 곽태일)은 초유 발효... 홈네트워크와 방위산업 등 다양한 분야에 보안 솔루션을 공급하며 경량 양자내성암호(PQC) 기술의 오픈소스... ",
+      "search_keyword": "발효 소스",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "ff3e829661fc",
+      "title": "82세 선우용여, 5성급 호텔 조식 먹고 북촌 나들이…&quot;잘 먹는 노인이 오...",
+      "url": "https://www.insight.co.kr/news/586698",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T23:10:00+09:00",
+      "content": "한옥마을에서 '저당 글루텐 프리 빵' 베이킹과 따뜻한 나눔으로 하루를 채웠다. 지난 17일 유튜브 채널 '순풍... 여기에 아몬드 슬라이스와 민트 잎을 얹어 150도 오븐에서 25분간 구워낸 뒤 산딸기 소스와 블루베리를 곁들여... ",
+      "search_keyword": "저당 소스",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "bd7ab4ab1a0c",
+      "title": "‘28kg 감량’ 진서연, 이렇게 먹으니 날씬하지…아침 식사 보니?",
+      "url": "https://n.news.naver.com/mnews/article/296/0000108787?sid=103",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T23:06:00+09:00",
+      "content": "햄프시드는 대마 종자의 껍질을 제거한 식품으로, 식물성 단백질과 불포화지방산, 마그네슘, 아연 등의 영양소를 함유하고 있다. 식감이 부드러워 요거트에 뿌려 먹기 좋으며 식물성 단백질과 지방산을 보충하는 데 도움이... ",
+      "search_keyword": "식물성 단백질",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "2b88b5af95bd",
+      "title": "비건 카망베르 흰 껍질, 숙성하며 달라지는 향과 속살",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=425109",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T22:46:00+09:00",
+      "content": "작용해 단백질과 지방의 변화를 돕는다. 2024년 연구는 이런 분해 과정이 향을 만들고 속살을 더 부드럽고 크리미하게 하는 데 관여한다고 설명한다. 다만 식물성 재료의 성분과 배양 조건에 따라 결과가... ",
+      "search_keyword": "식물성 단백질",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "1250e3927a3f",
+      "title": "영국 비건협회, BBC 방송 위해 29분 영화 제작",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=425062",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T21:12:00+09:00",
+      "content": "영화는 동물성 식품 생산이 동물에게 미치는 영향과 식량 자원 문제를 비건협회의 관점에서 다뤘다. 우유와 치즈 없이 건강을 유지할 수 있는지, 동물 분뇨 없이 땅을 비옥하게 할 수 있는지도 질문으로 제시했다.... ",
+      "search_keyword": "비건 식품",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "9212586bf0b8",
+      "title": "“취소표도 없어요”…새벽배송 넘어 미식 경험 경쟁, 컬리푸드페스타...",
+      "url": "https://n.news.naver.com/mnews/article/024/0000110439?sid=101",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T21:01:00+09:00",
+      "content": "모두 자신의 이름이나 식당 이름을 내건 가정간편식(HMR)을 컬리에서 판매하는 셰프들이다. 온라인에서... 대상 청정원은 컬리와 손잡고 개발한 컬리 전용 파스타 소스 브랜드 ‘컬리너리정원’을 처음 공개했다. 12년 만에... ",
+      "search_keyword": "HMR 소스",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "0b4da8f5f8da",
+      "title": "영국 비건협회 창립 멤버 샐리 슈리글리의 발자취",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=425045",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T20:40:00+09:00",
+      "content": "협회의 70주년 역사 자료는 초기 비건들이 적합한 식품과 생활용품을 찾기 어려워 단체가 관련 제품을 조사하고 목록을 만드는 데 힘을 쏟았다고 기록한다. 슈리글리가 간행물 배포를 맡았던 기록은 창립 이후... ",
+      "search_keyword": "비건 식품",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "50eb9e818d30",
+      "title": "GS25, 145kcal에 단백질 15g 담은 '닭양쌈' 선봬…웰니스 수요 공략",
+      "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=216878",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T19:42:00+09:00",
+      "content": "주요 트렌드로 제시됐다. GS25는 이러한 소비 흐름에 맞춰 열량과 단백질 함량을 함께 고려한 닭양쌈을 기획했다. 닭양쌈은 밀가루 대신 양배추를 활용해 양념한 닭가슴살을 감싼 제품이다. 양배추를 육수에 삶아... ",
+      "search_keyword": "양념 트렌드",
+      "category": "product",
+      "keywords": [
+        "닭양쌈",
+        "저칼로리 단백질",
+        "양배추 쌈",
+        "닭가슴살 양념"
+      ],
+      "summary": "GS25가 출시한 '닭양쌈'은 밀가루 피 대신 양배추를 사용하여 저칼로리(145kcal)와 고단백(15g)을 동시에 충족하는 웰니스 간편식이다. 육수에 삶은 양배추로 양념된 닭가슴살을 감싸 식감과 건강을 모두 잡은 것이 특징이다. 소스/양념류 관점에서는 저칼로리 식단에 적합한 특제 양념 소스 개발과 원료 간의 조합이 돋보인다.",
+      "relevance_score": 8,
+      "trend_signal": "rising",
+      "key_ingredients": [
+        "양배추",
+        "닭가슴살",
+        "양념 소스"
+      ],
+      "actionable_insight": "밀가루 대체 원료(채소 피)와 조합하여 저칼로리 구현이 가능한 저당·저염 소스 및 마리네이드 기술 개발 필요"
+    },
+    {
+      "id": "7cf73c6881e9",
+      "title": "[현장] 장보기의 경계를 허물다... 컬리, 미식으로 세대를 잇다",
+      "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=216838",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T19:02:00+09:00",
+      "content": "남양유업은 발효유 브랜드 '불가리스'를 중심으로 부스를 꾸몄다. 녹색을 바탕으로 제품 시식 공간과... 대상은 컬리 전용 브랜드 '컬리너리정원'의 파스타 소스 2종을 이번 행사에서 최초 공개한다. 온라인 유통을... ",
+      "search_keyword": "발효 소스",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "dac1b682640d",
+      "title": "하이트진로음료, '하루한곡 통곡물차'→샤브올데이, '샤폴리 맛피아' 출...",
+      "url": "https://www.slist.kr/news/articleView.html?idxno=790920",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T18:32:00+09:00",
+      "content": "장 건강, 포만감, 혈당 관리, 저당 소비를 위해 하루 식단 속에서 식이섬유 섭취를 의식적으로 늘리는 새로운... 새콤매콤한 토마토소스에 바질 향을 더한 '아라비아따 치킨 윙봉'은 어린이 고객들이 즐겨 찾았다. 부드러운... ",
+      "search_keyword": "저당 소스",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "f31cd6363a9d",
+      "title": "햇반 서른살에 온더고 기술력까지…컬리에 '헤쳐 모여' [르포]",
+      "url": "https://www.ngetnews.com/news/articleView.html?idxno=557252",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T18:28:00+09:00",
+      "content": "청정원은 파스타 소스를 전면에 내세웠다. 지난해 간편식 브랜드 '호밍스'를 중심으로 부스를 꾸렸던 것과... 저당 브랜드 '프로젝트 H'와 샐러드 브랜드 '피그 인 더 가든' 등이다. 부스 한쪽에서는 여러 브랜드의 제품을... ",
+      "search_keyword": "저당 소스",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "2caed4740cb5",
+      "title": "한국인들 즐겨 먹는데 ‘얼려서’ 팔았더니 초대박…中서 580만줄 팔린 ...",
+      "url": "https://n.news.naver.com/mnews/article/011/0004694439?sid=101",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T18:12:00+09:00",
+      "content": "간편하게 한 끼를 해결할 수 있는 데다 쌀과 채소, 식물성 단백질 등 다양한 식재료를 한 번에 섭취할 수 있다는 점이 해외 소비자들의 관심을 끌었다. 특히 미국은 육류가 포함된 식품의 수출에 제약이 있어 유부와... ",
+      "search_keyword": "식물성 단백질",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "4df6a420c43a",
+      "title": "2026 ‘다이소 베스트 아이템’ 10",
+      "url": "https://www.esquirekorea.co.kr/article/1915098",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T18:12:00+09:00",
+      "content": "식물성 특허 성분이 두피 컨디션을 산뜻하게 정돈해 주어 매일 쓰는 데일리 샴푸로 활용하기 좋습니다. 단돈... 삼진제약 베러핏 고단백 저당쉐이크 초코맛 당 부담은 낮추고 단백질은 든든히 채운 배러핏 단백질 쉐이크.... ",
+      "search_keyword": "식물성 단백질",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "128eeed39697",
+      "title": "“‘겨울철 별미’를 집에서?”… 초록마을 ‘프리미엄 홈다이닝 예약전...",
+      "url": "https://n.news.naver.com/mnews/article/296/0000108780?sid=103",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T17:48:00+09:00",
+      "content": "헴철은 헤모글로빈과 미오글로빈 등 동물의 혈액과 근육에 존재하는 단백질에 결합된 형태의 철분이다. 일반적으로 식물성 식품에 들어 있는 철분보다 체내 흡수율이 높다. 돼지고기에는 탄수화물의 에너지 전환에... ",
+      "search_keyword": "식물성 단백질",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "6862fbb33350",
+      "title": "[르포] 화면 밖으로 나온 컬리…맛보고 다시 장바구니로",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261218010007858",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T17:42:00+09:00",
+      "content": "풀무원은 이달 선보인 외식간편식 브랜드 '본격'의 마포식 떡볶이와 사누끼 생우동, 중화볶음밥을 한곳에서... 샘표는 '새미네부엌' 부스에서 김치양념을 활용해 배추를 절이지 않고 겉절이를 만드는 과정을 직접... ",
+      "search_keyword": "간편식 양념",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "24afedb6f8c5",
+      "title": "플랜트 '멀티그린즈 M-1', 출시 8개월 만 1,000만 포 판매 돌파",
+      "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=57678",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T17:32:00+09:00",
+      "content": "프리바이오틱스와 식이섬유에 12종의 비건 혼합 유산균을 더했으며, 비타민 A·B군·C를 비롯한 각종 비타민과 미네랄, 식물성 단백질 등을 배합해 여러 영양 성분을 한 번에 섭취할 수 있도록 설계했다. 또한 히비스커스... ",
+      "search_keyword": "식물성 단백질",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "79f171bbb11b",
+      "title": "충분히 쉬어도 피곤하고 유독 추위 탄다면…빈혈 의심해야",
+      "url": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81315",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T17:00:00+09:00",
+      "content": "헤모글로빈은 적혈구에 들어 있는 단백질로 혈액이 붉은색을 띠게 한다. 폐에서 받아들인 산소와 결합해... 특히 비타민 C는 식물성 식품에 들어 있는 철분이 몸에 잘 흡수되도록 돕는다. 콩이나 녹색 채소를 먹을 때 귤... ",
+      "search_keyword": "식물성 단백질",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "1574119b456b",
+      "title": "[백세시대 건강요리] 몸이 원하는 삼삼한 밥상 (193) 곤드레야 순두부 아...",
+      "url": "https://www.100ssd.co.kr/news/articleView.html?idxno=215496",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T16:46:00+09:00",
+      "content": "▷양념재료= 참기름 30g, 올리브유 50g, 레몬즙 30g, 후추 5g, 쌈장 15g, 알룰로스 30g, 식용유 200g, 간장 5g... 뿌린 후, 얇게 썬 참외를 올려 마무리하면 완성! (출처:우리 몸이 원하는 삼삼한 밥상 15/식품의약품안전처)",
+      "search_keyword": "알룰로스 식품",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "24970934f536",
+      "title": "우리 농산물 가치·전통 식품문화 전파…'실천 중심' 식생활교육 추진",
+      "url": "https://www.agrinet.co.kr/news/articleView.html?idxno=409858",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T16:40:00+09:00",
+      "content": "저당·저염이 우선 과제 지속가능한 식생활과 우리 농산물의 가치를 확산해온 각 지역별 식생활교육 성과와 우수사례를 공유하고, 내년도 사업방향 및 식생활교육 발전방향을 모색하는 자리가 마련됐다. 농림축산식품부... ",
+      "search_keyword": "저염 식품",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "48f26f5c13d3",
+      "title": "[현장리뷰] 컬리의 한겨울 미식 축제…&quot;N번째 오는 이유 있네&quot;",
+      "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=47291",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T16:36:00+09:00",
+      "content": "샘표 부스/사진=김경은 기자 전통 발효식품과 장류를 기반으로 성장한 대상의 청정원과 샘표는 요리 경험에 초점을 맞췄다. 청정원은 컬리와 공동 개발한 파스타 소스 '컬리너리정원'의 시식 공간을 마련했으며, 12년 만에... ",
+      "search_keyword": "발효 소스",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "44f87c696240",
+      "title": "[똑똑한유통] 동원그룹 컬리푸드페스타 참가, 롯데웰푸드 파스퇴르 육아...",
+      "url": "https://www.ekn.kr/web/view.php?key=20261218021305407",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T16:28:00+09:00",
+      "content": "캠퍼스 매장 치킨 판매 1~3위는 골든프라이드치킨, 시크릿소스치킨, 허니갈릭치킨이고 순살 비중이 높았다.... 프로그램 취지는 우리 발효 문화인 전통 장의 가치를 알리고 지역 취약계층의 식생활을 돕는 것이다.... ",
+      "search_keyword": "발효 소스",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "edcea7ce52fa",
+      "title": "외식 프랜차이즈, '황새족' 겨냥 핵심 고객층 세분화 확대",
+      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733737",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T15:58:00+09:00",
+      "content": "매콤달콤한 양념의 비빔국수를 중심으로 기존 고객의 자녀 세대까지 소비층을 넓힌다. 10여가지 채소와... 프랜차이즈 외식업계 관계자는 &quot;새로운 트렌드를 만들거나 소비자의 라이프스타일을 바꿔야 하는 아이템이라면... ",
+      "search_keyword": "양념 트렌드",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "91c02cac387d",
+      "title": "[WIKI 현장] 12년 만에 옷 갈아입은 대상 청정원…컬리 협업 파스타소스...",
+      "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196560",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T15:40:00+09:00",
+      "content": "지난 2년간 가정간편식(HMR) 브랜드 '호밍스'로 행사에 참여해 온 대상은 올해 처음으로 파스타 소스를 전면에 내세웠다. 대상은 '컬러풀 파스타 소스 숍'을 콘셉트로 새 패키지의 색상과 디자인을 부스 전반에 적용했다.... ",
+      "search_keyword": "HMR 소스",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "98bc0aa100b3",
+      "title": "다올PE, HMR 강자 교동식품 인수 추진…F&amp;B 볼트온 전략",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450354",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T15:28:00+09:00",
+      "content": "다올PE는 지난 2021년 소스 전문 제조업체 엠지푸드솔루션을 인수한 뒤 2022년 1천900억원 규모로 결성한 2호 블라인드 펀드를 활용해 소스 제조사 올리브와 국·탕·찌개 HMR 업체 진한식품을 묶어 약 700억원에 추가... ",
+      "search_keyword": "HMR 소스",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "9d8897f4e300",
+      "title": "밀가루 대신 양배추…GS25, 2900원 저칼로리 간편식 출시",
+      "url": "https://www.peoplewatch.co.kr/article/view/ppw202612180013",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T15:10:00+09:00",
+      "content": "편의점 GS25가 양배추로 양념한 닭가슴살을 감싼 '닭가슴살양배추쌈(닭양쌈)'을 출시한다. 닭양쌈은... 농림축산식품부도 '2027 식품외식산업전망'에서 웰니스 소비 확산을 주요 트렌드로 제시했다. 과거 식단 관리가... ",
+      "search_keyword": "양념 트렌드",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "5beb036042da",
+      "title": "연차 내고 ‘오픈런’…입장권 완판된 컬리푸드페스타",
+      "url": "https://n.news.naver.com/mnews/article/076/0004476270?sid=101",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T14:16:00+09:00",
+      "content": "샘표는 '새미네부엌' 부스에 실제 주방을 연상시키는 공간을 마련하고 김치양념을 활용한 조리 과정을 시연했다. 풀무원은 최근 출시한 외식간편식 브랜드 '본격'을 내세워 떡볶이와 생우동, 중화볶음밥 등의 시식... ",
+      "search_keyword": "간편식 양념",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "bb5a65e0fcba",
+      "title": "[유통레이더] 신세계몰, 아성다이소, 홈플러스 익스프레스, 아모레퍼시...",
+      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1436862",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T14:00:00+09:00",
+      "content": "가정간편식(HMR)까지 선보이는 미식 행사를 2주 연속 진행한다. 18일부터 20일까지는 크리스마스 홈파티와... 사진= 대상 청정원 제공 ◇대상 청정원, '컬리푸드페스타 2026' 참가…파스타소스 신제품 공개 대상 청정원이... ",
+      "search_keyword": "HMR 소스",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "6a2093e380f5",
+      "title": "[CEO&amp;뉴스] 세계가 찾는 불닭···김정수, 삼양식품 성장 기반 넓힌다",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646200",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T13:48:00+09:00",
+      "content": "불닭 소스 등 소스·조미소재 매출은 2024년 406억원에서 2025년 687억원으로 69.4% 증가했다. 올해 상반기 매출도 534억원을 기록해 역대 최대 실적을 새로 쓸 것으로 전망된다. 건강기능식품 브랜드 '스핀들'을 선보이는 등... ",
+      "search_keyword": "건강기능식품 소스",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "208f1da960ed",
+      "title": "햇반 생일파티부터 프리미엄 간편식까지…식품업계, 컬리푸드페스타 총...",
+      "url": "https://www.newsinside.kr/news/articleView.html?idxno=5074243",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T13:22:00+09:00",
+      "content": "대상은 최근 12년 만에 전면 개편한 청정원 파스타 소스 패키지 디자인을 적용해 '컬러풀 파스타 소스 숍'을... 풀무원은 오는 2028년까지 본격을 국내 프리미엄 가정간편식(HMR) 및 RMR 시장을 선도하는 브랜드로... ",
+      "search_keyword": "HMR 소스",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "36a4ddf9fb1d",
+      "title": "GS25, 웰니스 식품 라인업 확대…'닭가슴살양배추쌈' 출시",
+      "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134331",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T13:20:00+09:00",
+      "content": "소비 트렌드에 맞춰 식단 관리용 간편식 상품군을 확대한다. GS25는 열량 부담을 낮추고 단백질을 함유한 '닭가슴살양배추쌈(닭양쌈)'을 출시한다고 18일 밝혔다. 신제품은 밀가루 대신 육수에 삶은 양배추로 양념한... ",
+      "search_keyword": "양념 트렌드",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "82c02c60f2fa",
+      "title": "[현장] 먹고 배우고 차리고...컬리가 펼친 184개 브랜드의 크리스마스 식...",
+      "url": "http://www.popcornnews.net/news/articleView.html?idxno=144743",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T13:04:00+09:00",
+      "content": "샘표는 주택과 주방을 연상시키는 공간을 마련해 김치양념을 활용한 조리 과정을 시연하고 갓 버무린... 대기업뿐 아니라 컬리 고객의 취향과 트렌드에 맞춘 중소 브랜드들이 소비자와 직접 만날 수 있는 접점이 마련된... ",
+      "search_keyword": "양념 트렌드",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    },
+    {
+      "id": "75e88e1ecd58",
+      "title": "[현장] 맛보고 즐기고 장바구니까지…'컬리푸드페스타'에 모인 식품업계",
+      "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103476",
+      "source": "Naver News",
+      "language": "ko",
+      "published_at": "2026-12-18T12:44:00+09:00",
+      "content": "# 김치 만드는 주방에 고단백 파스타까지…건강·집밥 트렌드 반영 건강과 집밥을 키워드로 소비자 공략에... 연두와 연두링, 육수한포, 김치양념 등 자사 제품을 활용해 요리 초보자도 쉽게 집밥을 만들 수 있다는 점을... ",
+      "search_keyword": "양념 트렌드",
+      "category": "other",
+      "keywords": [],
+      "summary": null,
+      "relevance_score": null
+    }
+  ],
+  "ai_summary": "오늘 50건 수집. 주요 키워드: 홈파티(2회), 저당(2회), 농산물 업사이클링(1회), 규격 외 농산물(1회), 액상형 천연 조미료(1회), 부산물 활용(1회), 친환경 R&D(1회), 자연회복(1회)",
+  "youtube_highlights": [],
+  "trends_summary": {
+    "google_trends": [
+      {
+        "keywords": [
+          "소스",
+          "양념",
+          "저당 소스",
+          "발효 소스",
+          "저염"
+        ],
+        "timeseries": {
+          "소스": [
+            58,
+            64,
+            57,
+            54,
+            45,
+            59,
+            56,
+            47,
+            72,
+            63,
+            63,
+            63,
+            58,
+            67,
+            73,
+            72,
+            76,
+            62,
+            64,
+            64,
+            61,
+            65,
+            72,
+            75,
+            65,
+            62,
+            61,
+            62,
+            60,
+            75
+          ],
+          "양념": [
+            29,
+            30,
+            45,
+            30,
+            29,
+            35,
+            40,
+            27,
+            48,
+            33,
+            26,
+            31,
+            30,
+            28,
+            31,
+            34,
+            33,
+            24,
+            23,
+            22,
+            22,
+            24,
+            31,
+            29,
+            22,
+            21,
+            19,
+            21,
+            23,
+            29
+          ],
+          "저당 소스": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "발효 소스": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "저염": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1,
+            1,
+            2,
+            0,
+            0
+          ]
+        },
+        "related_rising": {
+          "소스": [
+            "야끼 소바 소스",
+            "치미 추리 소스",
+            "프리 토스 치즈 소스",
+            "샤브샤브 땅콩 소스",
+            "참깨 빵 위에 순 쇠고기 패티 두장 특별한 소스 양상추 치즈 피클 양파 까지"
+          ],
+          "양념": [
+            "김장 양념 레시피",
+            "김장 김치 양념 황금 레시피",
+            "김치 양념 만들기",
+            "김장 양념 만들기",
+            "김장 10 포기 양념"
+          ]
+        }
+      },
+      {
+        "keywords": [
+          "식품 트렌드",
+          "비건 식품",
+          "건강식품",
+          "간편식",
+          "HMR"
+        ],
+        "timeseries": {
+          "식품 트렌드": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "비건 식품": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "건강식품": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            68,
+            0,
+            0,
+            72,
+            81,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "간편식": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            100,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "HMR": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "related_rising": {
+          "건강식품": [
+            "건강 기능 식품 교육 센터"
+          ]
+        }
+      },
+      {
+        "keywords": [
+          "hot sauce",
+          "plant-based sauce",
+          "fermented food",
+          "clean label",
+          "low sugar"
+        ],
+        "timeseries": {},
+        "related_rising": {}
+      }
+    ]
+  }
+}
