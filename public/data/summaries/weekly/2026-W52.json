@@ -2,151 +2,153 @@
   "week_id": "2026-W52",
   "start_date": "2026-12-21",
   "end_date": "2026-12-27",
-  "total_articles": 441,
+  "total_articles": 482,
   "days_included": [
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
   ],
   "top_keywords": [
     {
-      "keyword": "소스",
+      "keyword": "식물성 단백질",
       "count": 3
     },
     {
-      "keyword": "HMR",
-      "count": 3
-    },
-    {
-      "keyword": "저당",
+      "keyword": "저염식",
       "count": 2
     },
     {
-      "keyword": "고단백",
-      "count": 2
-    },
-    {
-      "keyword": "떡볶이 밀키트",
-      "count": 2
-    },
-    {
-      "keyword": "간편조리",
-      "count": 2
-    },
-    {
-      "keyword": "멕시카나",
-      "count": 2
-    },
-    {
-      "keyword": "양념치킨",
-      "count": 2
-    },
-    {
-      "keyword": "특제 양념 소스",
-      "count": 2
-    },
-    {
-      "keyword": "SSG닷컴",
-      "count": 2
-    },
-    {
-      "keyword": "가정간편식",
-      "count": 2
-    },
-    {
-      "keyword": "두바이쿠키",
+      "keyword": "사탕무 잎",
       "count": 1
     },
     {
-      "keyword": "수입량급감",
+      "keyword": "업사이클링 원료",
       "count": 1
     },
     {
-      "keyword": "유행단기화",
+      "keyword": "무가당",
       "count": 1
     },
     {
-      "keyword": "길고양이",
+      "keyword": "당류 저감",
       "count": 1
     },
     {
-      "keyword": "동물복지",
+      "keyword": "플레인 요거트",
       "count": 1
     },
     {
-      "keyword": "비건뉴스",
+      "keyword": "5060세대",
       "count": 1
     },
     {
-      "keyword": "안전캠페인",
+      "keyword": "저당 식품",
       "count": 1
     },
     {
-      "keyword": "비건인증",
+      "keyword": "올데이 다이닝",
       "count": 1
     },
     {
-      "keyword": "단무지",
+      "keyword": "이업종 협업",
       "count": 1
     },
     {
-      "keyword": "우엉",
+      "keyword": "양념 컵치킨",
       "count": 1
     },
     {
-      "keyword": "동물성원료",
+      "keyword": "메가MGC커피",
       "count": 1
     },
     {
-      "keyword": "교차오염",
+      "keyword": "사세",
       "count": 1
     },
     {
-      "keyword": "송년회 풍경",
+      "keyword": "현대백화점",
       "count": 1
     },
     {
-      "keyword": "고물가",
+      "keyword": "설 선물",
+      "count": 1
+    },
+    {
+      "keyword": "소비 트렌드",
+      "count": 1
+    },
+    {
+      "keyword": "품질 관리",
+      "count": 1
+    },
+    {
+      "keyword": "설 선물 세트",
+      "count": 1
+    },
+    {
+      "keyword": "유통 트렌드",
+      "count": 1
+    },
+    {
+      "keyword": "식품 선물세트",
+      "count": 1
+    },
+    {
+      "keyword": "할인 판매",
+      "count": 1
+    },
+    {
+      "keyword": "키토선생",
+      "count": 1
+    },
+    {
+      "keyword": "저당두유",
+      "count": 1
+    },
+    {
+      "keyword": "알룰로스",
       "count": 1
     }
   ],
   "daily_keyword_freq": {
-    "소스": 3,
-    "HMR": 3,
-    "저당": 2,
-    "고단백": 2,
-    "떡볶이 밀키트": 2,
-    "간편조리": 2,
-    "멕시카나": 2,
-    "양념치킨": 2,
-    "특제 양념 소스": 2,
-    "SSG닷컴": 2,
-    "가정간편식": 2,
-    "두바이쿠키": 1,
-    "수입량급감": 1,
-    "유행단기화": 1,
-    "길고양이": 1,
-    "동물복지": 1,
-    "비건뉴스": 1,
-    "안전캠페인": 1,
-    "비건인증": 1,
-    "단무지": 1,
-    "우엉": 1,
-    "동물성원료": 1,
-    "교차오염": 1,
-    "송년회 풍경": 1,
-    "고물가": 1
+    "식물성 단백질": 3,
+    "저염식": 2,
+    "사탕무 잎": 1,
+    "업사이클링 원료": 1,
+    "무가당": 1,
+    "당류 저감": 1,
+    "플레인 요거트": 1,
+    "5060세대": 1,
+    "저당 식품": 1,
+    "올데이 다이닝": 1,
+    "이업종 협업": 1,
+    "양념 컵치킨": 1,
+    "메가MGC커피": 1,
+    "사세": 1,
+    "현대백화점": 1,
+    "설 선물": 1,
+    "소비 트렌드": 1,
+    "품질 관리": 1,
+    "설 선물 세트": 1,
+    "유통 트렌드": 1,
+    "식품 선물세트": 1,
+    "할인 판매": 1,
+    "키토선생": 1,
+    "저당두유": 1,
+    "알룰로스": 1
   },
   "category_totals": {
-    "product": 10,
-    "other": 21,
+    "ingredient": 3,
+    "consumer": 8,
+    "product": 3,
+    "market": 2,
+    "manufacturing": 4,
     "regulation": 1,
-    "consumer": 9,
-    "ingredient": 1,
-    "market": 1
+    "other": 20
   },
   "highlighted_articles": [
     {
@@ -690,7 +692,8 @@
     "2026-12-23": 91,
     "2026-12-24": 85,
     "2026-12-25": 64,
-    "2026-12-26": 43
+    "2026-12-26": 43,
+    "2026-12-27": 41
   },
   "ai_summary": null
 }
