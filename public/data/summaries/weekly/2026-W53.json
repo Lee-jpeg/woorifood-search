@@ -2,103 +2,68 @@
   "week_id": "2026-W53",
   "start_date": "2026-12-28",
   "end_date": "2027-01-03",
-  "total_articles": 269,
+  "total_articles": 342,
   "days_included": [
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
   "top_keywords": [
     {
-      "keyword": "아미노산 스코어",
-      "count": 2
-    },
-    {
-      "keyword": "단백질",
-      "count": 2
-    },
-    {
-      "keyword": "소비 트렌드",
-      "count": 2
+      "keyword": "식물성 단백질",
+      "count": 6
     },
     {
       "keyword": "저당",
+      "count": 4
+    },
+    {
+      "keyword": "비건",
+      "count": 3
+    },
+    {
+      "keyword": "누룽지 소스",
+      "count": 3
+    },
+    {
+      "keyword": "무가당 두유",
       "count": 2
     },
     {
-      "keyword": "오리온",
+      "keyword": "식이섬유",
       "count": 2
     },
     {
-      "keyword": "소스",
+      "keyword": "서리태",
       "count": 2
     },
     {
-      "keyword": "단백질 품질",
+      "keyword": "저칼로리",
+      "count": 2
+    },
+    {
+      "keyword": "외식 트렌드",
+      "count": 2
+    },
+    {
+      "keyword": "리그난",
       "count": 1
     },
     {
-      "keyword": "필수 아미노산",
+      "keyword": "참기름",
       "count": 1
     },
     {
-      "keyword": "동식물성 단백질",
+      "keyword": "HACCP",
       "count": 1
     },
     {
-      "keyword": "코리아그랜드세일",
+      "keyword": "할랄",
       "count": 1
     },
     {
-      "keyword": "이삭토스트",
-      "count": 1
-    },
-    {
-      "keyword": "시그니처 소스",
-      "count": 1
-    },
-    {
-      "keyword": "K-푸드",
-      "count": 1
-    },
-    {
-      "keyword": "방한 관광객",
-      "count": 1
-    },
-    {
-      "keyword": "유산균",
-      "count": 1
-    },
-    {
-      "keyword": "영양식",
-      "count": 1
-    },
-    {
-      "keyword": "아미노산스코어",
-      "count": 1
-    },
-    {
-      "keyword": "동식물성단백질",
-      "count": 1
-    },
-    {
-      "keyword": "건강기능식품",
-      "count": 1
-    },
-    {
-      "keyword": "식물성 단백질",
-      "count": 1
-    },
-    {
-      "keyword": "동식물성 배합",
-      "count": 1
-    },
-    {
-      "keyword": "건강",
-      "count": 1
-    },
-    {
-      "keyword": "유통",
+      "keyword": "서리태 두유",
       "count": 1
     },
     {
@@ -106,44 +71,80 @@
       "count": 1
     },
     {
-      "keyword": "글로벌 시장",
+      "keyword": "한미사이언스",
+      "count": 1
+    },
+    {
+      "keyword": "아워홈",
+      "count": 1
+    },
+    {
+      "keyword": "차승원 제육볶음",
+      "count": 1
+    },
+    {
+      "keyword": "냉동 간편식",
+      "count": 1
+    },
+    {
+      "keyword": "고춧가루 양념",
+      "count": 1
+    },
+    {
+      "keyword": "바싹 볶음",
+      "count": 1
+    },
+    {
+      "keyword": "제육볶음",
+      "count": 1
+    },
+    {
+      "keyword": "전통 식재료 현대적 재해석",
+      "count": 1
+    },
+    {
+      "keyword": "웰니스",
+      "count": 1
+    },
+    {
+      "keyword": "건강",
       "count": 1
     }
   ],
   "daily_keyword_freq": {
-    "아미노산 스코어": 2,
-    "단백질": 2,
-    "소비 트렌드": 2,
-    "저당": 2,
-    "오리온": 2,
-    "소스": 2,
-    "단백질 품질": 1,
-    "필수 아미노산": 1,
-    "동식물성 단백질": 1,
-    "코리아그랜드세일": 1,
-    "이삭토스트": 1,
-    "시그니처 소스": 1,
-    "K-푸드": 1,
-    "방한 관광객": 1,
-    "유산균": 1,
-    "영양식": 1,
-    "아미노산스코어": 1,
-    "동식물성단백질": 1,
-    "건강기능식품": 1,
-    "식물성 단백질": 1,
-    "동식물성 배합": 1,
-    "건강": 1,
-    "유통": 1,
+    "식물성 단백질": 6,
+    "저당": 4,
+    "비건": 3,
+    "누룽지 소스": 3,
+    "무가당 두유": 2,
+    "식이섬유": 2,
+    "서리태": 2,
+    "저칼로리": 2,
+    "외식 트렌드": 2,
+    "리그난": 1,
+    "참기름": 1,
+    "HACCP": 1,
+    "할랄": 1,
+    "서리태 두유": 1,
     "헬시플레저": 1,
-    "글로벌 시장": 1
+    "한미사이언스": 1,
+    "아워홈": 1,
+    "차승원 제육볶음": 1,
+    "냉동 간편식": 1,
+    "고춧가루 양념": 1,
+    "바싹 볶음": 1,
+    "제육볶음": 1,
+    "전통 식재료 현대적 재해석": 1,
+    "웰니스": 1,
+    "건강": 1
   },
   "category_totals": {
-    "product": 6,
-    "other": 70,
-    "consumer": 6,
-    "ingredient": 1,
-    "regulation": 1,
-    "manufacturing": 3
+    "product": 8,
+    "consumer": 8,
+    "manufacturing": 1,
+    "market": 4,
+    "other": 50,
+    "ingredient": 2
   },
   "highlighted_articles": [
     {
@@ -674,7 +675,8 @@
   "daily_article_counts": {
     "2026-12-28": 88,
     "2026-12-29": 94,
-    "2026-12-30": 87
+    "2026-12-30": 87,
+    "2026-12-31": 73
   },
   "ai_summary": null
 }
