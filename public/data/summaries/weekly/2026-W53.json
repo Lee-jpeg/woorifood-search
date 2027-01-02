@@ -2,13 +2,14 @@
   "week_id": "2026-W53",
   "start_date": "2026-12-28",
   "end_date": "2027-01-03",
-  "total_articles": 392,
+  "total_articles": 431,
   "days_included": [
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "top_keywords": [
     {
@@ -16,137 +17,136 @@
       "count": 3
     },
     {
-      "keyword": "고물가",
+      "keyword": "누룽지 소스",
       "count": 2
     },
     {
-      "keyword": "단백질",
+      "keyword": "국산 쌀",
       "count": 2
     },
     {
-      "keyword": "안경만두",
+      "keyword": "두부",
+      "count": 2
+    },
+    {
+      "keyword": "비만치료제",
       "count": 1
     },
     {
-      "keyword": "IP콜라보",
+      "keyword": "식품 소비",
       "count": 1
     },
     {
-      "keyword": "2030여심",
+      "keyword": "건강 트렌드",
       "count": 1
     },
     {
-      "keyword": "식품유통",
+      "keyword": "식단 변화",
       "count": 1
     },
     {
-      "keyword": "캐릭터마케팅",
+      "keyword": "견과류",
       "count": 1
     },
     {
-      "keyword": "북부 론 와인",
+      "keyword": "불포화지방산",
       "count": 1
     },
     {
-      "keyword": "페어링 소스",
+      "keyword": "영양성분",
       "count": 1
     },
     {
-      "keyword": "허브 소고기 스테이크",
+      "keyword": "믹스넛",
       "count": 1
     },
     {
-      "keyword": "오리 가슴살구이",
+      "keyword": "해리포터",
       "count": 1
     },
     {
-      "keyword": "버섯소스",
+      "keyword": "캐릭터 콜라보",
       "count": 1
     },
     {
-      "keyword": "무가당",
+      "keyword": "3040세대",
       "count": 1
     },
     {
-      "keyword": "저칼로리",
+      "keyword": "이색 식품",
       "count": 1
     },
     {
-      "keyword": "토마토소스",
+      "keyword": "한정판 마케팅",
       "count": 1
     },
     {
-      "keyword": "생선가스",
+      "keyword": "손톱 건강",
       "count": 1
     },
     {
-      "keyword": "공장 급식",
+      "keyword": "케라틴",
       "count": 1
     },
     {
-      "keyword": "SSM",
+      "keyword": "비타민 C",
       "count": 1
     },
     {
-      "keyword": "근거리 장보기",
+      "keyword": "영양 성분",
       "count": 1
     },
     {
-      "keyword": "퀵커머스",
+      "keyword": "해외 소비 트렌드",
       "count": 1
     },
     {
-      "keyword": "유통 주도권",
+      "keyword": "비건",
       "count": 1
     },
     {
-      "keyword": "짜르르",
+      "keyword": "저지방",
       "count": 1
     },
     {
-      "keyword": "삼양식품",
-      "count": 1
-    },
-    {
-      "keyword": "우지",
+      "keyword": "무설탕",
       "count": 1
     }
   ],
   "daily_keyword_freq": {
     "식물성 단백질": 3,
-    "고물가": 2,
-    "단백질": 2,
-    "안경만두": 1,
-    "IP콜라보": 1,
-    "2030여심": 1,
-    "식품유통": 1,
-    "캐릭터마케팅": 1,
-    "북부 론 와인": 1,
-    "페어링 소스": 1,
-    "허브 소고기 스테이크": 1,
-    "오리 가슴살구이": 1,
-    "버섯소스": 1,
-    "무가당": 1,
-    "저칼로리": 1,
-    "토마토소스": 1,
-    "생선가스": 1,
-    "공장 급식": 1,
-    "SSM": 1,
-    "근거리 장보기": 1,
-    "퀵커머스": 1,
-    "유통 주도권": 1,
-    "짜르르": 1,
-    "삼양식품": 1,
-    "우지": 1
+    "누룽지 소스": 2,
+    "국산 쌀": 2,
+    "두부": 2,
+    "비만치료제": 1,
+    "식품 소비": 1,
+    "건강 트렌드": 1,
+    "식단 변화": 1,
+    "견과류": 1,
+    "불포화지방산": 1,
+    "영양성분": 1,
+    "믹스넛": 1,
+    "해리포터": 1,
+    "캐릭터 콜라보": 1,
+    "3040세대": 1,
+    "이색 식품": 1,
+    "한정판 마케팅": 1,
+    "손톱 건강": 1,
+    "케라틴": 1,
+    "비타민 C": 1,
+    "영양 성분": 1,
+    "해외 소비 트렌드": 1,
+    "비건": 1,
+    "저지방": 1,
+    "무설탕": 1
   },
   "category_totals": {
-    "product": 6,
-    "consumer": 8,
-    "other": 28,
-    "market": 2,
-    "manufacturing": 2,
-    "regulation": 2,
-    "ingredient": 2
+    "consumer": 11,
+    "ingredient": 3,
+    "product": 5,
+    "market": 3,
+    "regulation": 1,
+    "other": 16
   },
   "highlighted_articles": [
     {
@@ -683,7 +683,8 @@
     "2026-12-29": 94,
     "2026-12-30": 87,
     "2026-12-31": 73,
-    "2027-01-01": 50
+    "2027-01-01": 50,
+    "2027-01-02": 39
   },
   "ai_summary": null
 }
